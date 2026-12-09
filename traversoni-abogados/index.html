@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>TRAVERSONI Abogados | Brandbook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;0,900;1,300&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: estudio jurídico sereno y preciso; firme sin rigidez, cercano sin informalidad.
+IDEA: el brandbook impreso del estudio llevado a una landing navegable por capítulos.
+PICTURE: la masterbrand sobre blanco y bandas en azul noche con el dorado como acento.
+COLOUR and TYPE: azul noche #004282, dorado #C7BE93, grises #6D6E72 y #3A3A3C; Roboto.
+LAYOUT: barra fija con capítulos; cada capítulo en tres columnas: tesis, desarrollo y consecuencias.
+*/
+:root{color-scheme:light;
+--bg:#ffffff;--soft:#F2F1EF;--line:#dedcd6;--ink:#3A3A3C;--mute:#6D6E72;
+--azul:#004282;--noche:#002F67;--celeste:#539BC9;--dorado:#C7BE93;--doradoD:#8F8A6A;--doradoL:#ECE5BB}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Roboto",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{margin:0;line-height:1.15;text-wrap:balance}
+p{margin:0 0 .9em}
+a{color:var(--azul)}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(36px,5vw,80px) max(5vw,16px)}
+.band.alt{background:var(--soft)}
+.band.noche{background:linear-gradient(135deg,#002F67,#004282 60%,#3E6FB7);color:#fff}
+.band.noche a{color:var(--doradoL)}
+.scroll{overflow-x:auto}
+
+header.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topin{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);max-width:1340px;margin:0 auto}
+.mark{flex:none;display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:500;font-size:15px}
+.mark img{height:34px;width:auto;display:block}
+nav.chap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+nav.chap::-webkit-scrollbar{display:none}
+nav.chap a{flex:none;text-decoration:none;color:var(--mute);font-size:14px;padding:8px 10px;border-radius:8px;white-space:nowrap}
+nav.chap a:hover,nav.chap a.on{color:var(--ink);background:var(--soft)}
+nav.chap a b{color:var(--doradoD);margin-right:4px}
+.fksc{flex:none;display:block;width:44px;height:44px}.fksc img{width:100%;height:100%;object-fit:contain;display:block}
+
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(44px,6vw,68px);font-weight:900;letter-spacing:-.01em;color:var(--azul)}
+.hero .lead{font-size:18px;max-width:34em;margin-top:18px}
+.hero img{width:100%;height:auto;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--mute)}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+
+.chead{display:flex;align-items:baseline;gap:18px;padding-bottom:18px;border-bottom:2px solid var(--ink);margin-bottom:28px}
+.noche .chead{border-bottom-color:rgba(255,255,255,.6)}
+.chead .n{font-size:clamp(40px,5vw,56px);font-weight:300;color:var(--dorado);line-height:1}
+.chead h2{font-size:clamp(28px,3.4vw,40px);font-weight:300}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1.25fr);gap:clamp(20px,3vw,44px)}
+.cols.two{grid-template-columns:minmax(0,1fr) minmax(0,2.5fr)}
+@media(max-width:960px){.cols,.cols.two{grid-template-columns:1fr}}
+.thesis{font-weight:700;color:var(--azul);font-size:18px;line-height:1.45}
+.thesis p{margin-bottom:.8em}
+.thesis .plain{font-weight:400;color:var(--ink);font-size:16px}
+h3{font-size:clamp(20px,2vw,24px);font-weight:700;line-height:1.2;color:var(--ink);margin:0 0 12px}
+h3.k{font-size:clamp(22px,2.4vw,28px);color:var(--azul)}
+.noche h3,.noche h3.k{color:#fff}
+.blk{margin-bottom:26px}
+.quote{font-size:clamp(22px,2.6vw,30px);font-weight:300;line-height:1.3;border-left:4px solid var(--dorado);padding-left:20px;margin:6px 0 24px}
+.pull{font-weight:700;font-size:19px;line-height:1.4}
+ul.gt{list-style:none;padding:0;margin:0}
+ul.gt li{padding-left:20px;position:relative;margin-bottom:10px}
+ul.gt li::before{content:"";position:absolute;left:0;top:.45em;width:5px;height:14px;background:linear-gradient(#539BC9,#002F67)}
+.noche ul.gt li::before{background:var(--dorado)}
+
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:1000px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.g4{grid-template-columns:1fr}}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:18px 20px;border-top:4px solid var(--dorado)}
+.noche .card{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.2);border-top-color:var(--dorado);color:#fff}
+.card h4{font-size:18px;margin-bottom:8px}
+.card .num{font-size:18px;color:var(--doradoD);font-weight:700;margin-bottom:6px}
+.noche .card .num{color:var(--dorado)}
+.card p{margin:0;color:var(--mute)}
+.noche .card p{color:rgba(255,255,255,.85)}
+.ppp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:860px){.ppp{grid-template-columns:1fr}}
+.ppp .card{border-top:6px solid var(--azul)}
+.pcq{font-size:clamp(28px,3vw,36px)!important;font-weight:900;color:var(--azul)!important;margin-bottom:12px!important}
+
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:clamp(17px,1.8vw,22px);line-height:1.25;color:var(--ink);font-weight:500;border-bottom:2px solid var(--ink);padding:8px 10px}
+td{border-bottom:1px solid var(--line);padding:12px 10px;vertical-align:top}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-size:12px}.stack td:empty{display:none}}
+
+.wr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.wr>div{border-radius:6px;padding:16px 18px}
+.ok{background:#e9ecdd}.no{background:#f7e3e3}
+.wr h4{font-size:13px;margin-bottom:8px;letter-spacing:.02em}
+.wr p{font-size:18px;margin:0 0 6px}
+.no p{text-decoration:line-through;text-decoration-color:#c0392b}
+@media(max-width:700px){.wr{grid-template-columns:1fr}}
+.ns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:8px}
+.ns div{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:14px 16px;font-size:15px}
+.ns .n0{color:#b03a2e;text-decoration:line-through;text-decoration-color:#b03a2e}
+.ns .s0{color:var(--azul);font-weight:700;margin-top:6px}
+@media(max-width:860px){.ns{grid-template-columns:1fr}}
+.bio{background:var(--bg);border:1px solid var(--line);border-left:6px solid var(--azul);border-radius:6px;padding:22px 24px}
+.bio h4{font-size:20px;letter-spacing:.02em}.bio .rol{color:var(--mute);margin-bottom:12px}
+
+.spec{margin:0}.spec .plate{background:#fff;border:1px solid var(--line);border-radius:6px;padding:clamp(20px,4vw,48px);display:grid;place-items:center}
+.spec img,.figw img{width:100%;height:auto;display:block}
+.spec figcaption,.figw figcaption{font-size:14px;color:var(--mute);margin-top:10px}
+.spec figcaption b,.figw figcaption b{color:var(--ink)}
+.specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:860px){.specs{grid-template-columns:1fr}}
+.figw{margin:0}.figw img{border-radius:6px;border:1px solid var(--line)}
+.rule{display:flex;flex-wrap:wrap;gap:10px;font-size:13px;font-weight:700;margin-top:16px}
+.rule span{border:1px solid #c0392b;color:#c0392b;border-radius:4px;padding:4px 10px}
+.namebox{font-size:clamp(26px,3.4vw,40px);font-weight:300;margin:6px 0}
+.pal4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:860px){.pal4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.scale{border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.scale div{height:38px;display:flex;align-items:center;padding:0 12px;font-size:12px;font-variant-numeric:tabular-nums}
+.scale h4{font-size:15px;padding:10px 12px;background:var(--bg)}
+.mainc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:22px}
+@media(max-width:860px){.mainc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sw{display:flex;gap:12px;align-items:center}.sw i{flex:none;width:56px;height:56px;border-radius:50%}
+.sw div{font-size:12.5px;line-height:1.5}.sw b{font-size:14px;display:block}
+.type{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end}
+.type .aa{font-size:clamp(90px,14vw,170px);font-weight:300;line-height:.9;color:var(--azul)}
+.type .w div{border-bottom:1px solid var(--line);padding:8px 0;display:flex;justify-content:space-between;gap:12px}
+@media(max-width:700px){.type{grid-template-columns:1fr}}
+.typebar{margin-top:24px;background:#002F67;color:#fff;border-radius:6px;padding:22px 26px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.typebar b{font-size:24px}.typebar span{font-size:22px;font-weight:300;display:block}.typebar em{font-style:normal;font-size:44px;color:var(--dorado);font-weight:500}
+footer{background:#231f20;color:#e9e9e9}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:start}
+footer a{color:var(--dorado)}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
+:focus-visible{outline:3px solid var(--dorado);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<header class="top">
+ <div class="topin">
+  <a class="mark" href="#inicio"><img src="assets/isotipo.png" alt="">Brandbook</a>
+  <nav class="chap" id="nav" aria-label="Capítulos">
+   <a href="#manifiesto">Manifiesto</a>
+   <a href="#proposito"><b>1</b>Propósito</a>
+   <a href="#posicionamiento"><b>2</b>Posicionamiento</a>
+   <a href="#publicos"><b>3</b>A quién le hablamos</a>
+   <a href="#promesa"><b>4</b>Promesa</a>
+   <a href="#oferta"><b>5</b>Oferta</a>
+   <a href="#voz"><b>6</b>Voz y tono</a>
+   <a href="#historia"><b>7</b>Historia</a>
+   <a href="#identidad"><b>8</b>Identidad visual</a>
+  </nav>
+  <a class="fksc" href="https://fksc.com.ar" title="FKSC | Comunicación Estratégica"><img src="assets/fksc-brujula.png" alt="FKSC | Comunicación Estratégica"></a>
+ </div>
+</header>
+
+<main>
+<section class="band" id="inicio">
+ <div class="wrap hero">
+  <div>
+   <h1>Brandbook</h1>
+   <p class="lead">El objetivo de este manual es asegurar que todas las comunicaciones y representaciones de la marca sean coherentes y reflejen fielmente la identidad y los valores del estudio, en cualquier medio y en cualquier contexto.</p>
+   <p class="lead" style="margin-top:8px">Así construimos una imagen fuerte y reconocible, y facilitamos el trabajo de cualquier integrante del equipo o agencia que represente la marca: todos siguen las mismas directrices.</p>
+   <div class="chips"><span class="chip">Versión 1 · diciembre 2026</span></div>
+  </div>
+  <div><img src="assets/masterbrand.png" alt="Masterbrand de TRAVERSONI Abogados"></div>
+ </div>
+</section>
+
+<section class="band noche" id="manifiesto">
+ <div class="wrap cols two">
+  <div><h2 style="font-size:clamp(28px,3.4vw,40px);font-weight:300">Manifiesto</h2><p style="margin-top:6px;font-size:clamp(20px,2.2vw,26px);font-weight:700">TRAVERSONI Abogados</p></div>
+  <div style="font-size:17px;max-width:44em">
+   <p>Conocemos el momento exacto en que un asunto jurídico deja de ser solo jurídico. Cuando una empresa crece, cuando un socio se va, cuando una inversión cruza una frontera, cuando una familia tiene que decidir cómo sigue. Ahí lo legal se vuelve decisión de negocio, y la decisión de negocio se vuelve personal.</p>
+   <p>Sabemos también lo que suele pasar después. El asunto se reparte. Un abogado para lo societario, otro para lo laboral, otro en cada provincia, otro en cada país. Cada uno sabe lo suyo y nadie sabe todo. Y quien tiene que decidir termina coordinando a sus propios asesores, justo cuando menos tiempo tiene para hacerlo.</p>
+   <p>Creemos que eso no debería pasar. Creemos que la confianza es un activo que tiene que llegar tan lejos como el negocio. Por eso primero entendemos. El negocio, los objetivos, las personas y lo que está en juego detrás de cada decisión. Recién después ofrecemos una solución jurídica.</p>
+   <p>Por eso trabajamos como un equipo y no como una suma de oficinas. Cada integrante aporta su especialidad y puede apoyarse en la del resto cuando el asunto lo pide. El conocimiento se comparte; las oportunidades se multiplican.</p>
+   <p>Por eso construimos, a lo largo de más de 25 años, una red de colegas de probada solvencia en todo el país. Y durante más de 15, relaciones internacionales que hoy nos permiten acompañar a nuestros clientes en Latinoamérica, Estados Unidos, Europa y Asia.</p>
+   <p>Preferimos anticipar antes que litigar. Y cuando el conflicto es inevitable, lo enfrentamos con firmeza, con una mirada jurídica y económica a la vez: no nos alcanza con ganar el expediente, nos importa el negocio que queda después.</p>
+   <p>No le quitamos a nadie la decisión. Se la devolvemos más clara.</p>
+   <p>Hay empresas, empresarios y familias que tienen todo para crecer. No les falta visión. No les falta capital. Les falta alguien que entienda su negocio y que siga ahí cuando el asunto se complica.</p>
+   <p>Esto somos. Y esto sostenemos, todos los días.</p>
+   <p class="pull" style="margin-top:20px;color:var(--dorado)">Experiencia local. Visión internacional.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <div class="chead"><div><h2>Cultura TRAVERSONI Abogados</h2></div></div>
+  <p style="max-width:52em;margin-bottom:22px">Estos principios definen cómo nos sentamos a la mesa de cada cliente y cómo sostenemos, junto a él, lo que decidimos.</p>
+  <div class="g4">
+   <div class="card"><div class="num">1</div><h4>Primero entender, después aconsejar</h4><p>Antes de la norma está el negocio, y antes del negocio, las personas. Una respuesta técnicamente perfecta a la pregunta equivocada no sirve.</p></div>
+   <div class="card"><div class="num">2</div><h4>La confianza llega tan lejos como el negocio</h4><p>Quien recibe un asunto responde por él hasta el final, aunque intervengan otros profesionales, acá o afuera.</p></div>
+   <div class="card"><div class="num">3</div><h4>Las personas adecuadas para cada asunto</h4><p>Armamos el equipo según la necesidad concreta. La experiencia específica pesa más que la disponibilidad.</p></div>
+   <div class="card"><div class="num">4</div><h4>El conocimiento se comparte</h4><p>Ningún integrante enfrenta en soledad un problema complejo si puede recurrir a la experiencia del conjunto. Lo que uno sabe, lo aprovechan todos.</p></div>
+   <div class="card"><div class="num">5</div><h4>Anticipar antes que litigar</h4><p>El mejor conflicto es el que no llega. Y cuando llega, lo enfrentamos con firmeza y con el menor impacto posible en el negocio.</p></div>
+   <div class="card"><div class="num">6</div><h4>Hablar claro es parte del trabajo</h4><p>Si el cliente no puede decidir con lo que le dijimos, el trabajo no está terminado.</p></div>
+   <div class="card"><div class="num">7</div><h4>Reglas claras entre nosotros</h4><p>Compartimos clientes, asuntos y honorarios bajo pautas transparentes, que se revisan cuando el interés de las partes lo aconseja.</p></div>
+   <div class="card"><div class="num">8</div><h4>Relaciones de largo plazo</h4><p>No trabajamos por expediente. Construimos vínculos que duran más que cualquier asunto.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap cols">
+  <div><h2 style="font-size:clamp(26px,3vw,34px);font-weight:300">Un viaje en ascensor…</h2><p style="margin-top:8px;color:var(--mute)">Lo que hacemos, contado en treinta segundos.</p></div>
+  <div><h3 class="k">Qué somos y para quién</h3><p class="quote" style="font-size:20px">«Somos un estudio jurídico de Buenos Aires con más de treinta años acompañando a empresas, empresarios, inversores y familias empresarias en sus negocios, sus inversiones y sus conflictos, en Argentina y en el exterior».</p></div>
+  <div><h3 class="k">Qué hacemos y qué nos distingue</h3><p class="quote" style="font-size:20px">«Reunimos en un mismo equipo lo societario, los contratos, lo laboral, lo tributario, el litigio y la planificación patrimonial, con una red de colegas en todo el país y en el mundo. Sostenemos una atención personalizada con nuestro cliente, aunque llegue a otra provincia o a otro continente».</p></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <div class="chead"><div><h2>Porqué · Cómo · Qué</h2></div></div>
+  <div class="ppp">
+   <div class="card"><div class="num pcq">Porqué</div><h4>Creemos que la confianza es un activo que tiene que llegar tan lejos como el negocio.</h4><p style="margin-top:12px">No es una afirmación sobre el trato cordial. Es una afirmación sobre el valor del asesoramiento personalizado: la confianza acumula conocimiento del negocio, de las personas y de lo que está en juego.</p><p style="margin-top:10px">Si tenemos razón, mantener un único interlocutor no hace sentir mejor al cliente: lo hace decidir mejor. Es verificable, y por eso se puede prometer.</p><p style="margin-top:10px">También define lo que no somos: no somos un directorio de corresponsales ni una mesa de entradas que reparte asuntos. Somos quienes siguen respondiendo cuando el asunto crece.</p></div>
+   <div class="card"><div class="num pcq">Cómo</div><h4>Comprendemos el negocio antes de ofrecer una solución jurídica, y reunimos para cada asunto a las personas adecuadas, con un único punto de contacto.</h4><p style="margin-top:12px">El cómo es lo que vuelve creíble al porqué. Son cinco principios:</p><ul class="gt" style="margin-top:8px"><li><b>Primero entendemos.</b> Después aconsejamos.</li><li><b>Quien conduce el asunto habla con el cliente.</b> Atención senior y directa.</li><li><b>Armamos el equipo según el asunto.</b> La especialidad que el caso pide, no la que está disponible.</li><li><b>Coordinamos y respondemos.</b> En cualquier provincia o país, el vínculo pasa por nosotros.</li><li><b>Traducimos.</b> Lo jurídico y lo regulatorio, en información clara para decidir.</li></ul></div>
+   <div class="card"><div class="num pcq">Qué</div><h4>Brindamos soluciones jurídicas integrales a empresas, empresarios, inversores y familias, en Argentina y en el mundo, con la cercanía de un estudio boutique y el alcance de una red.</h4><p style="margin-top:12px">Un equipo, múltiples capacidades:</p><ul class="gt" style="margin-top:8px"><li>Corporativo y Societario</li><li>Contratos y Negocios</li><li>Laboral · Litigios · Compliance</li><li>Tributario · Aduanero y Comercio Exterior</li><li>Planificación Patrimonial, Sucesoria y Fiscal</li></ul><p style="margin-top:10px">Estas capacidades se integran según lo que cada asunto necesita: asesoramiento continuo y preventivo, representación firme cuando el conflicto es inevitable, cobertura en todo el territorio argentino y alcance internacional a través de relaciones propias y de GGI Global Alliance.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 1 -->
+<section class="band alt" id="proposito">
+ <div class="wrap">
+  <div class="chead"><span class="n">1</span><div><h2>Propósito de la marca</h2></div></div>
+  <div class="cols">
+   <div class="thesis"><p>En TRAVERSONI Abogados creemos que la confianza es un activo que tiene que llegar tan lejos como el negocio.</p><p class="plain">Entendemos el negocio antes de ofrecer una solución jurídica, y reunimos para cada asunto a las personas adecuadas —en Argentina y en el mundo— con un único interlocutor que responde por todo.</p></div>
+   <div>
+    <div class="blk"><h3>Lo que lo sustenta</h3>
+    <ul class="gt"><li>Lo jurídico casi nunca llega solo. Detrás de cada asunto hay un negocio, un patrimonio o una familia, y una decisión que alguien tiene que tomar. Aconsejar sin entender eso es responder con precisión técnica la pregunta equivocada.</li>
+    <li>Cuando un asunto crece, cruza una provincia o una frontera, o pide otra especialidad, lo habitual es que el cliente empiece de nuevo con otro asesor. La confianza que había construido se queda en la primera oficina. Un activo que no acompaña al negocio deja de ser un activo.</li>
+    <li>Por eso el asunto puede viajar, pero el vínculo no se interrumpe. Quien conoce al cliente coordina a los profesionales que el caso necesita, acá o afuera, y sigue respondiendo por el conjunto.</li>
+    <li>No le quitamos al cliente la decisión. Se la devolvemos más clara: traducimos lo jurídico y lo regulatorio en información que se puede usar para decidir.</li></ul></div>
+   </div>
+   <div>
+    <div class="blk"><h3>Cómo se dice hacia afuera</h3><p class="quote" style="font-size:24px">«Experiencia local.<br>Visión internacional.»</p><p>Si el propósito es la creencia, esta frase es su prueba: dice dónde estamos parados y hasta dónde llegamos sin cambiar de interlocutor. Es la firma del estudio. La acompaña un concepto de apoyo que explica cómo lo hacemos posible: <b>«Un equipo. Múltiples capacidades.»</b></p></div>
+    <div class="blk"><h3>Lo que el propósito nos obliga</h3><p>Un propósito que no cambia decisiones es decoración. Este cambia tres:</p>
+    <ul class="gt"><li><b>A quién sumamos a cada asunto:</b> a quien tiene la experiencia específica que el caso pide, no a quien está disponible.</li><li><b>Cómo nos organizamos:</b> un único punto de coordinación por cliente, aunque intervengan profesionales de otras provincias o de otros países.</li><li><b>Cómo hablamos:</b> primero el negocio, después la norma. Si el cliente no puede decidir con lo que le dijimos, el trabajo no terminó.</li></ul></div>
+   </div>
+  </div>
+  <p style="max-width:52em;color:var(--mute);font-size:15px;margin-top:8px">Esta es la única capa de la marca que no se construye desde el análisis. Se reconoce o no se reconoce. Todo lo demás —el posicionamiento, la promesa, la oferta— se deduce de acá.</p>
+ </div>
+</section>
+
+<!-- 2 -->
+<section class="band" id="posicionamiento">
+ <div class="wrap">
+  <div class="chead"><span class="n">2</span><div><h2>Posicionamiento</h2></div></div>
+  <div class="cols">
+   <div class="thesis"><p>Somos un estudio con la cercanía de una boutique y el alcance de una red.</p><p class="plain">El cliente habla siempre con quien conduce su asunto, y ese asunto puede llegar a cualquier provincia del país o a cualquier mercado del mundo sin cambiar de interlocutor.</p></div>
+   <div><h3>El mercado obliga a elegir</h3><p>De un lado, los grandes estudios: amplitud de servicios y presencia, a costa de que el socio que abrió la relación ya no esté en el día a día del asunto.</p><p>Del otro, el abogado de confianza o el estudio boutique: trato directo y senior, con un techo cuando el caso pide otra especialidad, otra jurisdicción u otro idioma.</p></div>
+   <div><h3>Los tres diferenciales</h3><ul class="gt"><li><b>Atención senior y directa.</b> Quien conduce el asunto es quien habla con el cliente. Sin intermediarios y sin traspasos.</li><li><b>Un equipo, no una suma de oficinas.</b> Especialidades que se integran según cada asunto: corporativo, contratos, laboral, litigios, compliance, tributario, aduanero y planificación patrimonial.</li><li><b>Alcance federal e internacional, con un solo punto de contacto.</b> Más de 25 años de relaciones profesionales en todo el país y más de 15 de práctica internacional, fortalecida por nuestra participación en GGI Global Alliance.</li></ul></div>
+  </div>
+  <p class="quote" style="margin-top:20px">La trayectoria nos da el criterio. La red nos da el alcance. El equipo nos da la profundidad.</p>
+  <div class="cols two" style="margin-top:10px">
+   <div><h3 class="k">La frontera que cuidamos</h3></div>
+   <div><p class="pull">La red es el alcance. La confianza es el producto.</p><p>Si el mercado nos lee como un estudio que «tiene corresponsales», competimos contra cualquier listado de abogados. Ofrecemos criterio propio que coordina y responde; la red y las especialidades son cómo lo hacemos posible.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 3 -->
+<section class="band alt" id="publicos">
+ <div class="wrap">
+  <div class="chead"><span class="n">3</span><div><h2>A quién le hablamos</h2></div></div>
+  <div class="cols">
+   <div class="thesis"><p>TRAVERSONI Abogados no tiene un solo público: tiene dos, y conviene decirlo sin rodeos porque cambia todo lo demás.</p></div>
+   <div><p>De un lado, empresas, empresarios, inversores y familias que necesitan decidir con respaldo jurídico, en Argentina o fuera de ella.</p><p>Del otro, profesionales de primer nivel que eligen trabajar en equipo sin resignar su práctica ni su identidad.</p></div>
+   <div><p class="pull" style="font-size:17px">El valor circula en las dos direcciones, o no circula.</p><p>Cuanto mejor es el equipo, más capacidades le ofrecemos al cliente. Cuantos más asuntos compartimos, más oportunidades tiene cada integrante. Ahí está el activo que no se compra.</p></div>
+  </div>
+
+  <h3 class="k" style="margin-top:30px">Lado cliente</h3>
+  <p style="max-width:52em">No hay un tamaño de cliente para TRAVERSONI Abogados: hay un momento. Una inversión, una venta, un conflicto entre socios, una transición generacional, una expansión. Lo que cambia es la escala del equipo, nunca el estándar.</p>
+  <div class="grid3" style="margin-top:14px">
+   <div class="card"><h4>Empresa mediana en crecimiento</h4><p>Necesita un asesor que conozca su negocio y se anticipe, no uno que aparezca cuando ya hay conflicto. Entramos por el asesoramiento continuo: contratos, laboral, societario y compliance.</p></div>
+   <div class="card"><h4>Empresa familiar y family office</h4><p>Necesita ordenar la relación entre empresa, patrimonio y familia, y preparar la continuidad. Entramos por la planificación patrimonial y sucesoria, los acuerdos de accionistas y el gobierno corporativo.</p></div>
+   <div class="card"><h4>Inversor del exterior</h4><p>Llega desde Estados Unidos, Europa o Asia y necesita un interlocutor local que entienda su forma de hacer negocios y la realidad en la que va a operar. Entramos por la estructuración de la inversión, desde el análisis inicial hasta su implementación.</p></div>
+   <div class="card"><h4>Empresa argentina que sale al mundo</h4><p>Necesita expandirse sin perder el control desde casa. Entramos coordinando profesionales de confianza en cada jurisdicción, con un solo punto de contacto en Argentina.</p></div>
+   <div class="card"><h4>Directorios y corporaciones</h4><p>Rinden cuentas ante accionistas y organismos de control. Entramos por compliance, investigaciones internas, responsabilidad de administradores y litigios complejos.</p></div>
+  </div>
+
+  <div class="cols two" style="margin-top:34px">
+   <div><h3 class="k">Lado profesional</h3></div>
+   <div><p>Abogados senior, consejeros <i>of counsel</i> y estudios de otras jurisdicciones, con trayectoria propia, que no quieren diluirse en una estructura rígida pero sí sumar capacidades que solos no tienen.</p><p>Lo que les ofrecemos no es un cargo ni un escritorio. Es un equipo con quien compartir conocimiento, clientes y oportunidades, bajo pautas claras y revisables. Lo que les pedimos es criterio propio y compromiso con el cliente común.</p><p class="pull" style="font-size:17px">La capacidad individual se potencia en el conjunto; no se reemplaza.</p></div>
+  </div>
+
+  <div class="cols two" style="margin-top:30px">
+   <div><h3 class="k">Qué mueve la decisión</h3></div>
+   <div><p>Elegir un abogado es una decisión emocional antes que racional. Nadie compra horas de asesoramiento: compra la tranquilidad de no equivocarse en algo que importa, y recién después busca los argumentos —trayectoria, especialidad, red— que justifiquen esa elección ante sí mismo y ante terceros.</p><p>Leído con la grilla motivacional de Steven Reiss —los dieciséis deseos básicos del Reiss Motivation Profile—, el mapa se ordena. De los dieciséis, apenas un puñado mueve esta decisión. Conviene saber cuáles, porque determinan con qué se abre una conversación y con qué se cierra.</p></div>
+  </div>
+
+  <h3 style="margin-top:26px">Los cuatro motores principales</h3>
+  <p style="max-width:52em">Son los deseos que más pesan en esta elección. El más subestimado es Tranquilidad: una confianza que llega tan lejos como el negocio es, en el fondo, tranquilidad sostenida, y es el deseo que más conviene reforzar.</p>
+  <div class="g4" style="margin-top:12px">
+   <div class="card" style="border-top-color:var(--azul)"><div class="num">1 · Tranquilidad</div><p>Quiere bajar la ansiedad frente a un riesgo que no termina de entender y el miedo a equivocarse en algo que no tiene vuelta atrás. Anticipar, explicar en claro y estar disponible calman más que cualquier dictamen.</p></div>
+   <div class="card" style="border-top-color:var(--azul)"><div class="num">2 · Orden</div><p>Quiere previsibilidad: contratos sólidos, reglas claras entre socios, cumplimiento al día. Le damos estructura a lo que hoy depende de la buena voluntad de las partes. Gancho: «Contratos sólidos, negocios previsibles».</p></div>
+   <div class="card" style="border-top-color:var(--azul)"><div class="num">3 · Poder</div><p>Quiere crecer, invertir, entrar en nuevos mercados, cerrar la operación. Lo legal no puede ser el freno: tiene que ser la herramienta. Lo ayudamos a ir por más, con respaldo.</p></div>
+   <div class="card" style="border-top-color:var(--azul)"><div class="num">4 · Honor y familia</div><p>Quiere preservar lo construido y hacer las cosas como corresponde. Decisivos en la empresa familiar y en la planificación patrimonial: ahí el derecho se vende como cuidado del patrimonio, del legado y de la continuidad.</p></div>
+  </div>
+  <h3 style="margin-top:26px">Los cuatro motores secundarios</h3>
+  <p style="max-width:52em">No cierran la elección, pero segmentan y matizan el mensaje según con quién estemos hablando.</p>
+  <div class="g4" style="margin-top:12px">
+   <div class="card"><div class="num">1 · Estatus</div><p>Pesa en el inversor y en el empresario que sale al mundo. Un asesor con trayectoria en directorios y relaciones internacionales es también una señal ante socios, bancos e inversores.</p></div>
+   <div class="card"><div class="num">2 · Aceptación</div><p>En quien teme preguntar lo que no sabe. El trato cercano —el abogado que «no parece abogado»— desarma esa barrera y habilita las preguntas que importan.</p></div>
+   <div class="card"><div class="num">3 · Curiosidad</div><p>Hay empresarios que valoran comprender el porqué de la norma tanto como la solución. A ellos les ofrecemos criterio y traducción, nunca jerga.</p></div>
+   <div class="card"><div class="num">4 · Ahorro</div><p>El equipo armado a la medida de cada asunto evita estructuras sobredimensionadas. Pero es argumento racional de cierre, nunca el motor emocional que abre.</p></div>
+  </div>
+  <p style="max-width:56em;margin-top:18px;color:var(--mute)">Hay un deseo que aparece en todo litigio y conviene nombrarlo: la venganza. No lo alimentamos; nuestro criterio es resolver con el menor impacto posible en el negocio, no ganar una pelea. Y hay deseos que no mueven esta decisión —contacto social, romance, actividad física—. Nombrarlos también sirve: nos evita escribir piezas que apuntan a lugares donde no hay nadie.</p>
+
+  <h3 class="k" style="margin-top:34px">Los cinco perfiles de cliente</h3>
+  <p style="max-width:52em">Las combinaciones típicas. No son segmentos de mercado: son formas de desear que atraviesan los segmentos.</p>
+  <div class="grid3" style="margin-top:12px">
+   <div class="card"><div class="num">1 · El dueño que crece</div><h4>Tranquilidad, orden y poder</h4><p>Tiene el negocio en marcha y lo legal le llega siempre tarde, cuando ya hay un problema. Le hablamos de anticipación, de previsibilidad y de crecer sin sobresaltos.</p></div>
+   <div class="card"><div class="num">2 · La familia empresaria</div><h4>Honor, familia, orden y tranquilidad</h4><p>Quiere profesionalizar sin perder el alma del negocio. Le hablamos de legado, de reglas claras entre quienes comparten apellido y de continuidad.</p></div>
+   <div class="card"><div class="num">3 · El inversor que llega</div><h4>Tranquilidad, orden y estatus</h4><p>Viene de otro mercado y desconfía de lo que no conoce. Le hablamos de un interlocutor local confiable, que entiende su forma de hacer negocios y la realidad argentina y regional.</p></div>
+   <div class="card"><div class="num">4 · El empresario que sale</div><h4>Poder, estatus y tranquilidad</h4><p>Quiere llevar su negocio afuera sin multiplicar asesores ni perder el control. Le hablamos de expansión coordinada, de respaldo en cada jurisdicción y de un solo punto de contacto.</p></div>
+   <div class="card"><div class="num">5 · El gerente de legales</div><h4>Tranquilidad, aceptación y estatus</h4><p>Es abogado, conduce el área legal de una compañía y elige al estudio externo. Su riesgo no es solo el asunto: es la elección, que tiene que defender ante el CEO, el directorio y los accionistas. Le hablamos de par a par: sumamos capacidad a su equipo sin competir con él.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 4 -->
+<section class="band" id="promesa">
+ <div class="wrap">
+  <div class="chead"><span class="n">4</span><div><h2>Promesa de valor</h2></div></div>
+  <div class="cols two">
+   <div class="thesis"><p>Respondemos por lo que controlamos.</p><p class="plain">El resultado de un juicio o de una negociación depende también de terceros; que el cliente decida entendiendo, con las personas adecuadas y sin perder el hilo, depende de nosotros. Ninguna pieza de comunicación puede correr esta promesa hacia el resultado.</p></div>
+   <div><p>Quien tiene un asunto importante necesita tres cosas: entender qué está en juego, contar con quien sabe y no tener que coordinar él mismo a sus asesores. Nuestra promesa nombra esa necesidad y se sostiene en cinco compromisos que cada cliente puede verificar:</p>
+    <div class="grid3" style="margin-top:14px">
+     <div class="card" style="border-top-color:var(--azul)"><div class="num">1</div><h4>Entendemos antes de aconsejar</h4><p>Conocemos el negocio, los objetivos y las personas antes de proponer una solución jurídica.</p></div>
+     <div class="card" style="border-top-color:var(--azul)"><div class="num">2</div><h4>Atención senior y directa</h4><p>Quien conduce el asunto es quien habla con el cliente. Siempre.</p></div>
+     <div class="card" style="border-top-color:var(--azul)"><div class="num">3</div><h4>Las personas adecuadas para cada asunto</h4><p>Armamos el equipo según la necesidad concreta, con la especialidad y la experiencia que el caso pide.</p></div>
+     <div class="card" style="border-top-color:var(--azul)"><div class="num">4</div><h4>Un único punto de contacto</h4><p>En cualquier provincia o país, coordinamos a los profesionales de confianza que el asunto requiere y respondemos por el conjunto.</p></div>
+     <div class="card" style="border-top-color:var(--azul)"><div class="num">5</div><h4>Claridad para decidir</h4><p>Traducimos lo jurídico y lo regulatorio en información clara y aplicable, a tiempo para actuar.</p></div>
+    </div>
+   </div>
+  </div>
+  <h3 class="k" style="margin-top:40px">Las cuatro condiciones innegociables</h3>
+  <p style="max-width:52em">Para que la promesa se cumpla tienen que darse condiciones que no son opcionales. Son la contracara de la promesa y se acuerdan antes de empezar.</p>
+  <div class="g4" style="margin-top:12px">
+   <div class="card"><div class="num">1</div><h4>Información completa desde el primer día</h4><p>Sin conocer el negocio y lo que está en juego no hay consejo que valga.</p></div>
+   <div class="card"><div class="num">2</div><h4>La coordinación es nuestra</h4><p>Cuando intervienen otros profesionales, en el país o en el exterior, el vínculo con el cliente pasa por nosotros. Así el conocimiento no se pierde en los traspasos.</p></div>
+   <div class="card"><div class="num">3</div><h4>Especialidad real en cada asunto</h4><p>No alcanza con la confianza. Quien se suma a un asunto tiene que dominar la materia.</p></div>
+   <div class="card"><div class="num">4</div><h4>Pautas claras de trabajo y de honorarios</h4><p>Se acuerdan antes de empezar y se revisan cuando el asunto cambia.</p></div>
+  </div>
+  <p class="quote" style="margin-top:30px">Trabajar en red no es tercerizar. Lo que se comparte es la capacidad; la responsabilidad, no.</p>
+ </div>
+</section>
+
+<!-- 5 -->
+<section class="band alt" id="oferta">
+ <div class="wrap">
+  <div class="chead"><span class="n">5</span><div><h2>La oferta</h2></div></div>
+  <div class="cols">
+   <div class="thesis"><p>Una sola puerta de entrada y todas las capacidades detrás.</p><p class="plain">Cada cliente accede a las especialidades que su asunto necesita, en el territorio que su negocio necesita, sin multiplicar interlocutores.</p></div>
+   <div><h3>Las áreas de práctica</h3><ul class="gt">
+    <li><b>Corporativo y Societario</b> · sociedades, accionistas, directores e inversores.</li>
+    <li><b>Contratos y Negocios</b> · contratos nacionales e internacionales y operaciones comerciales complejas.</li>
+    <li><b>Derecho Civil y Comercial</b> · prevención y litigio en materia civil y comercial.</li>
+    <li><b>Laboral</b> · asesoramiento preventivo y contencioso a empresas.</li>
+    <li><b>Litigios y Resolución de Conflictos</b> · mediación, negociación y juicio, con visión jurídica y económica.</li>
+    <li><b>Compliance, Investigaciones y Gobierno Corporativo</b> · políticas, investigaciones internas y asesoramiento a directorios.</li>
+    <li><b>Tributario</b> · operaciones, inversiones y transacciones nacionales e internacionales.</li>
+    <li><b>Aduanero y Comercio Exterior</b> · operaciones transfronterizas.</li>
+    <li><b>Planificación Patrimonial, Sucesoria y Fiscal</b> · empresas familiares y family offices.</li></ul></div>
+   <div><h3>Cómo lo armamos</h3><p>Un servicio integral que se arma a la medida de cada asunto. El equipo crece o se achica según la complejidad; la relación con el cliente se mantiene.</p><ul class="gt"><li>Asesoramiento continuo y preventivo, para anticipar riesgos antes de que se conviertan en conflictos.</li><li>Equipos conformados por asunto, con los profesionales más adecuados para la necesidad concreta.</li><li>Cobertura en todo el territorio argentino, con conocimiento local donde el cliente lo necesita.</li><li>Acompañamiento internacional en dos sentidos: inversión del exterior en Argentina y Latinoamérica, y empresas argentinas en el mundo.</li></ul></div>
+  </div>
+  <div class="cols two" style="margin-top:30px">
+   <div><h3 class="k">La red</h3></div>
+   <div><p>Es la infraestructura de nuestro alcance: más de 25 años de relaciones con estudios y profesionales de probada solvencia en distintas jurisdicciones del país, y más de 15 años de relaciones internacionales con abogados, contadores y asesores fiscales, fortalecidas por GGI Global Alliance.</p><p class="pull" style="font-size:17px">Es, además, la prueba tangible de la promesa: estándares homogéneos de calidad y un único punto de coordinación.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 6 -->
+<section class="band" id="voz">
+ <div class="wrap">
+  <div class="chead"><span class="n">6</span><div><h2>Voz, tono y lenguaje</h2></div></div>
+  <div class="cols">
+   <div class="thesis"><p>Este capítulo no define cómo suena la marca. Define cómo piensa, cómo se vincula y cómo se expresa en cada interacción.</p></div>
+   <div><div class="blk"><h3>Voz</h3><p>TRAVERSONI Abogados habla como alguien que entiende de negocios además de derecho. No explica la norma desde el escritorio: parte de la decisión que el cliente tiene que tomar. Es la voz de un asesor de confianza con recorrido, no la de un expediente.</p></div>
+    <div class="blk"><h3>Tono</h3><ul class="gt"><li>Firme, sin rigidez.</li><li>Cercano, sin informalidad.</li><li>Preciso: cada afirmación con su respaldo.</li><li>Sereno: quien ofrece tranquilidad no puede comunicar con alarma.</li></ul></div></div>
+   <div><div class="blk"><h3>Lenguaje</h3><p>Hablamos el idioma del negocio con el empresario y el técnico cuando corresponde. Traducimos siempre: si un término jurídico es necesario, se explica en claro la primera vez y no se vuelve a explicar. Usamos verbos de acción, frases cortas y ejemplos concretos.</p></div>
+    <div class="blk"><h3>Persona verbal</h3><p>Primera persona del plural en toda la comunicación institucional. En los perfiles profesionales, primera persona del singular: cada integrante habla por sí mismo y firma con el estudio. Y una precisión: el sujeto de las decisiones no es «la compañía». Decide una persona, y a esa persona le hablamos.</p></div></div>
+  </div>
+  <div class="ns">
+   <div><div class="n0">«Procedemos a la realización de un análisis de los contratos.»</div><div class="s0">«Revisamos los contratos.»</div></div>
+   <div><div class="n0">«Se efectuó la presentación de la denuncia.»</div><div class="s0">«Presentamos la denuncia.»</div></div>
+   <div><div class="n0">«Llevamos a cabo la estructuración de la inversión.»</div><div class="s0">«Estructuramos la inversión.»</div></div>
+  </div>
+
+  <h3 class="k" style="margin-top:40px">Las reglas de oro</h3>
+  <div class="grid3" style="margin-top:12px">
+   <div class="card"><div class="num">01</div><h4>Nunca prometemos un resultado</h4><p>Prometemos criterio, dedicación y claridad para decidir.</p></div>
+   <div class="card"><div class="num">02</div><h4>Nunca exponemos a un cliente</h4><p>Los casos se cuentan sin nombres, cifras ni datos que permitan identificarlo. La confidencialidad también comunica.</p></div>
+   <div class="card"><div class="num">03</div><h4>Ningún dato sin fuente verificable</h4><p>Un número sin dueño nos resta más de lo que suma.</p></div>
+   <div class="card"><div class="num">04</div><h4>Ninguna palabra que sirva para cualquiera</h4><p>Si la frase la puede firmar otro estudio, se reescribe.</p></div>
+   <div class="card"><div class="num">05</div><h4>Nada que suene a amenaza</h4><p>Informamos riesgos para decidir mejor, no para asustar.</p></div>
+   <div class="card"><div class="num">06</div><h4>Que el cliente entienda algo nuevo</h4><p>Si un texto no deja al cliente entendiendo algo que antes no entendía, no es TRAVERSONI Abogados.</p></div>
+  </div>
+
+  <h3 class="k" style="margin-top:40px">Somos un estudio. Así nos nombramos siempre.</h3>
+  <div class="cols" style="margin-top:6px">
+   <div class="thesis"><p>La palabra que elegimos para decir qué somos también dice cómo trabajamos.</p></div>
+   <div><p>En Argentina, «estudio» es la palabra con la que empresarios y colegas reconocen a un grupo de abogados que trabajan juntos. Es la palabra del ejercicio cercano y del trato directo: exactamente lo que prometemos.</p><ul class="gt"><li><b>Firma</b> es la traducción de <i>law firm</i>: habla el idioma de las grandes estructuras corporativas, el modelo del que nos diferenciamos.</li><li><b>Bufete</b> y <b>despacho</b> son formas de España y de México. Acá suenan a importado o a otra época.</li><li><b>Boutique</b> describe un modelo. La usamos como comparación («la cercanía de una boutique»), nunca como nombre.</li></ul></div>
+   <div><h3>Cómo se usa</h3><ul class="gt"><li>En la primera mención, el nombre completo: TRAVERSONI Abogados. Después, «el estudio», en minúscula.</li><li>«Equipo» para quienes integramos el estudio. «Red» para los colegas de otras jurisdicciones. «Integrantes» para nombrar a las personas.</li><li>En inglés, el nombre no se traduce y el estudio es «the firm».</li></ul><p style="margin-top:10px;color:#b03a2e"><b>Usos incorrectos:</b> «la firma», «el bufete», «el despacho» o «la boutique» para referirnos a nosotros.</p></div>
+  </div>
+
+  <h3 class="k" style="margin-top:40px">Cómo se escribe una bío</h3>
+  <div class="cols" style="margin-top:6px">
+   <div class="thesis"><p>Una bío no es un CV. El CV enumera lo que alguien hizo; la bío cuenta para qué le sirve eso al cliente.</p><p class="plain">Nadie contrata un título. Se contrata a alguien que ya resolvió algo parecido a lo que uno tiene enfrente.</p></div>
+   <div><h3>La estructura</h3><p>Cinco bloques, siempre en el mismo orden:</p><ul class="gt"><li><b>La mirada.</b> Una frase que dice qué decisiones acompaña y a quién. Abre con el cliente, no con el título ni con el año de egreso.</li><li><b>La prueba.</b> Dos o tres hitos concretos: cargos, tipos de operación, sectores, jurisdicciones. Sin nombres de clientes ni cifras confidenciales.</li><li><b>La forma de trabajar.</b> Una o dos frases propias sobre cómo ejerce.</li><li><b>Las áreas.</b> Hasta cuatro, separadas por punto medio.</li><li><b>Las credenciales.</b> Formación, certificaciones, colegiaciones e idiomas, en un bloque final y compacto.</li></ul></div>
+   <div><h3>Cómo se redacta</h3><ul class="gt"><li>Primera persona del singular en la web y en LinkedIn. Tercera persona en propuestas, presentaciones y prensa.</li><li>Tres extensiones: completa (120 a 150 palabras) para la web; breve (40 a 50) para propuestas; una línea para firmas de correo y paneles.</li><li>Misma extensión y mismo orden para todos. La simetría también comunica: ninguna bío pesa más que el estudio.</li><li>Cada afirmación con su evidencia al lado. «Amplia experiencia» no dice nada; «fui gerente de legales de una energética» lo dice todo.</li></ul></div>
+  </div>
+  <div class="bio" style="margin-top:20px">
+   <h4>JORGE GUSTAVO TRAVERSONI</h4><div class="rol">Abogado · ejemplo de bío completa</div>
+   <p>Acompaño a empresarios e inversores en las decisiones donde lo jurídico y el negocio se cruzan: una inversión, una reorganización societaria, un contrato internacional, un conflicto que conviene resolver antes de que escale.</p>
+   <p>Ejerzo desde hace más de treinta años. En los últimos quince construí una práctica internacional junto a abogados, contadores y asesores fiscales de América, Europa y Asia, hoy fortalecida por mi participación en GGI Global Alliance. Estructuro operaciones de financiamiento, analizo proyectos de inversión y mapeo riesgos regulatorios ante los organismos de control.</p>
+   <p>Me involucro directamente en cada asunto. Primero entiendo el negocio y lo que está en juego; después traduzco lo jurídico en información clara para decidir.</p>
+   <p><b>Mis áreas de acción son:</b> Corporativo y Societario · Contratos · Compliance y Gobierno Corporativo · Inversiones internacionales</p>
+   <p style="margin:0;color:var(--mute)">Soy abogado (UCA). Certificación Internacional en Ética y Compliance (UCEMA/AAEC–IFCA). Colegio Público de la Abogacía de la Capital Federal · Colegio de Abogados de San Isidro.</p>
+  </div>
+ </div>
+</section>
+
+<!-- 7 -->
+<section class="band alt" id="historia">
+ <div class="wrap">
+  <div class="chead"><span class="n">7</span><div><h2>Historia</h2></div></div>
+  <div class="cols">
+   <div class="thesis"><p>TRAVERSONI Abogados nació de más de tres décadas de ejercicio profesional, de asuntos compartidos, de relaciones construidas acá y afuera, y de la convicción de que un estudio puede ser, al mismo tiempo, cercano y amplio.</p><p class="plain">Lo contamos porque la confianza se construye sobre lo que se conoce. Los servicios se comparan. Las personas se eligen.</p></div>
+   <div><h3>El origen</h3><p>Durante más de treinta años, la práctica creció de la manera en que crecen las prácticas que duran: un cliente, un asunto, una relación de confianza, y después otro. En el camino se fue tejiendo una red de colegas en todo el país y, desde hace más de quince años, una práctica internacional construida sobre relaciones de largo plazo.</p><p>Esta nueva etapa ordena ese recorrido en una estructura moderna, flexible y colaborativa: profesionales con distintas especialidades, que comparten conocimiento, clientes y oportunidades, y que pueden apoyarse unos en otros cuando un asunto lo requiere.</p></div>
+   <div><h3>Lo que nos une</h3><p>Venimos de trayectorias distintas —el estudio, la empresa, el directorio, la gestión institucional— y compartimos una misma forma de entender la profesión: involucrarnos directamente en cada asunto, comprender el negocio y las personas detrás de cada decisión, y encontrar la mejor solución integrando a quien haga falta.</p><p>Es un proyecto evolutivo, y lo decimos con orgullo: las formas de colaboración se definen con flexibilidad según cada asunto, bajo pautas transparentes que se revisan cuando el interés de las partes lo aconseja.</p></div>
+  </div>
+  <p class="quote" style="margin-top:20px">Experiencia. Confianza. Colaboración. Alcance global.</p>
+ </div>
+</section>
+
+<!-- 8 -->
+<section class="band noche" id="identidad">
+ <div class="wrap cols two">
+  <div><span style="font-size:56px;font-weight:300;line-height:1;color:var(--dorado)">8</span></div>
+  <div><h2 style="font-size:clamp(28px,3.6vw,44px);font-weight:300">Guía de aplicación de la identidad visual</h2><p style="margin-top:14px;max-width:44em;font-size:17px">Cada aplicación de la marca, en medios digitales, impresos o en vía pública, tiene que mantener la coherencia visual y comunicacional. El objetivo es que cada punto de contacto con empresas, empresarios, inversores, familias y colegas refuerce lo que sostiene a TRAVERSONI Abogados: experiencia, atención directa, un equipo que integra capacidades y un alcance que no reconoce fronteras.</p></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <div class="chead"><div><h2>Representación textual de la identidad</h2></div></div>
+  <div class="cols">
+   <div class="thesis"><p>El nombre es el primer punto de contacto con una marca y el que más veces se repite.</p><p class="plain">Aparece en una propuesta, en un informe de directorio, en una firma de correo o en una conversación entre dos empresarios que se recomiendan. Cada aparición suma o resta reconocimiento.</p></div>
+   <div><p class="namebox"><b>TRAVERSONI</b> Abogados</p><p>Inserto en un texto, el nombre del estudio se escribe siempre de la misma forma: «TRAVERSONI» en mayúscula, y «Abogados» con la «A» en mayúscula y el resto en minúscula. El nombre no se traduce: también en inglés es TRAVERSONI Abogados.</p></div>
+   <div><h3>Con el tagline</h3><p>Al tagline lo separa de la firma una barra vertical, y respeta su propia escritura, con mayúscula inicial y punto final en cada frase:</p><p class="pull" style="font-size:17px">TRAVERSONI Abogados | Experiencia local. Visión internacional.</p></div>
+  </div>
+  <div class="wr" style="margin-top:20px">
+   <div class="ok"><h4>ESCRITURA CORRECTA</h4><p><b>TRAVERSONI Abogados</b></p></div>
+   <div class="no"><h4>ESCRITURA INCORRECTA</h4><p>TRAVERSONI ABOGADOS (dentro de un texto)</p><p>Traversoni abogados · Traversoni ABOGADOS</p><p>Estudio Traversoni · Traversoni &amp; Asociados</p><p>Traversoni Lawyers · TRAVERSONI - Estudio de abogados</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <div class="chead"><div><h2>Masterbrand</h2></div></div>
+  <p style="max-width:52em">La masterbrand es el principal identificador visual, y su uso correcto es crucial para mantener la consistencia de la marca en todos los medios.</p>
+  <div class="specs" style="margin-top:18px">
+   <figure class="spec"><div class="plate"><img src="assets/masterbrand.png" alt="Masterbrand con barra en degradé azul"></div><figcaption><b>Principal</b> · Barra en degradé azul.</figcaption></figure>
+   <figure class="spec"><div class="plate"><img src="assets/masterbrand-dorado.png" alt="Masterbrand con barra en degradé dorado"></div><figcaption><b>Alternativa de color</b> · Barra en degradé dorado.</figcaption></figure>
+   <figure class="spec"><div class="plate"><img src="assets/masterbrand-gris.png" alt="Masterbrand con barra en degradé gris"></div><figcaption><b>Gris</b> · Barra en degradé gris.</figcaption></figure>
+  </div>
+  <div class="rule"><span>No estirar</span><span>No comprimir</span><span>No aplicar sombras</span><span>Respetar sus proporciones</span></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <div class="chead"><div><h2>Otra aplicación del logotipo</h2></div></div>
+  <div class="cols two">
+   <div><p>Una versión sin la bajada «Abogados», para usos donde el estudio ya está identificado o donde el espacio no permite la versión completa.</p></div>
+   <figure class="spec"><div class="plate"><img src="assets/logotipo.png" alt="Logotipo TRAVERSONI sin la bajada Abogados"></div></figure>
+  </div>
+  <div class="rule"><span>No estirar</span><span>No comprimir</span><span>No aplicar sombras</span><span>Respetar sus proporciones</span></div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <div class="chead"><div><h2>Proporciones y área de resguardo</h2></div></div>
+  <div class="cols two">
+   <div><p><b>Siempre debe presentarse en su forma original</b> y no alterarse, expandirse ni distorsionarse cambiando sus proporciones de ninguna manera.</p><p style="color:var(--doradoD);font-weight:700">El área coloreada, determinada por la altura de la letra «T» del logo, es el espacio de resguardo que nunca debe ser invadido por otro objeto.</p></div>
+   <figure class="figw"><img src="assets/resguardo.png" alt="Grilla del área de resguardo de la masterbrand"></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <div class="chead"><div><h2>Colores</h2></div></div>
+  <p style="max-width:52em">La paleta debe utilizarse de forma coherente en todos los puntos de contacto para garantizar una imagen visual sólida y reconocible.</p>
+  <div class="pal4" style="margin-top:16px" id="scales"></div>
+  <h3 class="k" style="margin-top:30px">Principales</h3>
+  <div class="mainc" id="mainc"></div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <div class="chead"><div><h2>Tipografía: Roboto</h2></div></div>
+  <div class="type">
+   <div><div class="aa">Aa</div><p style="margin-top:20px;max-width:34em">Roboto es una fuente de Google con una familia amplia, que permite gran versatilidad de aplicación. La usamos en todos los textos, en colores oscuros sobre fondos blancos o claros para garantizar la legibilidad.</p></div>
+   <div class="w">
+    <div style="font-weight:300"><span>Light</span><span>Bajadas, citas y la bajada «Abogados»</span></div>
+    <div style="font-weight:400"><span>Regular</span><span>Texto corrido</span></div>
+    <div style="font-weight:500"><span>Medium</span><span>Subtítulos</span></div>
+    <div style="font-weight:700"><span>Bold</span><span>Títulos y destacados</span></div>
+    <div style="font-weight:900"><span>Black</span><span>Titulares grandes</span></div>
+    <p style="margin-top:14px;font-size:14px;letter-spacing:.02em">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ<br>abcdefghijklmnñopqrstuvwxyz<br>0123456789 @ % $ / ( ) ¿?</p>
+   </div>
+  </div>
+  <div class="typebar"><div><b>TRAVERSONI Abogados</b><span>Experiencia local. Visión internacional.</span></div><em>Aa</em></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <div class="chead"><div><h2>Otras aplicaciones del isologotipo</h2></div></div>
+  <div class="cols two">
+   <div><p>La identidad visual representada por el isologotipo puede presentarse con estas alternativas, y no de otra forma.</p></div>
+   <figure class="figw"><img src="assets/isologotipo-alternativas.png" alt="Isotipo en barras de degradé azul, dorado y gris, y la T con el compás en azul, dorado y negro" style="border:0"></figure>
+  </div>
+  <div class="rule"><span>No estirar</span><span>No comprimir</span><span>No aplicar sombras</span><span>Respetar sus proporciones</span></div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <div class="chead"><div><h2>Tamaños mínimos</h2></div></div>
+  <div class="cols two">
+   <div><p>La masterbrand y sus variantes tienen un umbral de reproducción por debajo del cual pierden legibilidad.</p><ul class="gt"><li><b>5 mm de alto</b> es la medida mínima sugerida para la aplicación de la marca.</li><li><b>20 mm de alto</b> es la medida mínima sugerida para que la marca se aplique con la bajada «Abogados».</li></ul></div>
+   <figure class="figw"><img src="assets/tamanos.png" alt="Masterbrand a 5, 10, 15 y 20 mm de alto" style="background:#fff;padding:16px"></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <div class="chead"><div><h2>El isologotipo en perfiles de redes sociales</h2></div></div>
+  <div class="cols two">
+   <div><p>En el perímetro circular de cada red, el isologotipo se presenta con estas alternativas, y no de otra forma.</p></div>
+   <figure class="figw"><img src="assets/rrss.png" alt="Isologotipo dentro de círculos en neutro, dorado, azul noche y negro" style="border:0"></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <div class="chead"><div><h2>Fondos color</h2></div></div>
+  <div class="cols two">
+   <div><p>La marca presenta variantes auxiliares sobre los colores primarios de la identidad. Se deben utilizar siempre respetando las visuales aquí representadas.</p></div>
+   <figure class="figw"><img src="assets/fondos-color.png" alt="Masterbrand sobre azul noche, dorado, gris y negro" style="border:0"></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <div class="chead"><div><h2>Backgrounds</h2></div></div>
+  <div class="cols two">
+   <div><p>Fondos para presentaciones, pantallas y piezas digitales, con la masterbrand y la firma «Experiencia local. Visión internacional.»</p></div>
+   <figure class="figw"><img src="assets/backgrounds.jpg" alt="Dos fondos con la masterbrand: azul noche con tagline y claro con formas en azul"></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <div class="chead"><div><h2>Aplicaciones de marca</h2></div></div>
+  <figure class="figw"><img src="assets/aplicaciones.jpg" alt="Papelería, cuaderno, tarjetas, folleto, lapicera y taza con la marca TRAVERSONI Abogados"></figure>
+ </div>
+</section>
+</main>
+
+<footer class="band">
+ <div class="wrap">
+  <div><h2 style="font-size:24px;font-weight:300">Guía de uso de la identidad visual</h2><p style="margin-top:12px">Para acceder al ToolKit con todos los masters y originales de la identidad visual de TRAVERSONI Abogados, y validar cualquier uso de la marca en una acción de comunicación, comunicarse con Frank Sozzani: <a href="mailto:franksozzani@fksc.com.ar">franksozzani@fksc.com.ar</a></p></div>
+  <div style="display:flex;gap:16px;align-items:center;justify-content:flex-end"><p style="font-size:13px;opacity:.75;margin:0;text-align:right">FKSC | Comunicación Estratégica<br>Versión 1 · diciembre 2026</p><a href="https://fksc.com.ar"><img src="assets/fksc-brujula.png" alt="FKSC" width="48" height="48"></a></div>
+ </div>
+</footer>
+
+<script>
+{
+const S=[["Azules",["#539BC9","#3E6FB7","#004282","#002F67","#001A4B"]],["Dorados",["#ECE5BB","#DBD19E","#C7BE93","#ACA47F","#8F8A6A"]],["Grises",["#BCBDC1","#8B8C90","#6D6E72","#4C4D4F","#3A3A3C"]],["Neutros",["#F2F1EF","#D9D9D7","#C2C3C1","#ACAEAB","#989B97"]]];
+const lum=h=>{const[r,g,b]=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));return .299*r+.587*g+.114*b};
+document.getElementById('scales').innerHTML=S.map(s=>`<div class="scale"><h4>${s[0]}</h4>${s[1].map(c=>`<div style="background:${c};color:${lum(c)>150?'#3A3A3C':'#fff'}">${c}</div>`).join('')}</div>`).join('');
+const M=[["Azul noche","#004282","100.70.00.30","0.66.130"],["Dorado","#C7BE93","23.20.47.0","199.190.147"],["Gris base","#6D6E72","58.50.46.14","109.110.114"],["Neutros","#C2C3C1","24.20.47.0","194.195.193"]];
+document.getElementById('mainc').innerHTML=M.map(m=>`<div class="sw"><i style="background:${m[1]}"></i><div><b>${m[0]}</b>HEX ${m[1]}<br>RGB ${m[3]}<br>CMYK ${m[2]}</div></div>`).join('');
+const links=[...document.querySelectorAll('#nav a')];
+const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id));const a=links.find(a=>a.classList.contains('on'));if(a){const n=document.getElementById('nav');n.scrollLeft=a.offsetLeft-n.offsetLeft-20}}})},{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('main section[id]').forEach(s=>io.observe(s));
+}
+</script>
+</body>
+</html>
