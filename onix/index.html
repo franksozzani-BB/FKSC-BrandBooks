@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Onix | Talent &amp; Growth · Brandbook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;900&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/*
+VOZ: estratégica, cercana y clara; firme sin rigidez, humana sin informalidad.
+IDEA: el brandbook de Onix llevado a una landing navegable por capítulos.
+IMAGEN: el masterbrand sobre fondos negros con líneas doradas y bandas doradas como acento.
+COLOR y TIPO: dorado #AC9E59, gris #7A7D7D, neutro #CBCAC8, negro #11100E; Kanit (principal) y Roboto (secundaria).
+DISEÑO: barra fija con capítulos; cada capítulo en tres columnas: tesis, desarrollo y consecuencias.
+*/
+:root{color-scheme:light;
+--bg:#ffffff;--soft:#F3F2EE;--line:#DCDAD3;--ink:#2B2A26;--mute:#6B6B68;
+--dorado:#AC9E59;--doradoD:#7F7440;--doradoL:#D1C698;--gris:#7A7D7D;--grafito:#3B3E3E;--neutro:#CBCAC8;--negro:#11100E;--noche:#1B1A16}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.6 "Kanit",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{margin:0;line-height:1.15;text-wrap:balance;font-weight:400}
+p{margin:0 0 .9em}
+a{color:var(--doradoD)}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(36px,5vw,80px) max(5vw,16px)}
+.band.alt{background:var(--soft)}
+.band.noche{background:radial-gradient(120% 90% at 85% 10%,#2B2922 0%,var(--negro) 60%);color:#fff}
+.band.dorado{background:var(--dorado);color:var(--negro)}
+.band.noche a{color:var(--doradoL)}
+
+header.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topin{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);max-width:1340px;margin:0 auto}
+.mark{flex:none;display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:500;font-size:15px}
+.mark img{height:34px;width:auto;display:block}
+nav.chap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+nav.chap::-webkit-scrollbar{display:none}
+nav.chap a{flex:none;text-decoration:none;color:var(--mute);font-size:14px;padding:8px 10px;border-radius:8px;white-space:nowrap}
+nav.chap a:hover,nav.chap a.on{color:var(--ink);background:var(--soft)}
+nav.chap a b{color:var(--doradoD);margin-right:4px;font-weight:700}
+.fksc{flex:none;display:block;width:44px;height:44px}.fksc img{width:100%;height:100%;object-fit:contain;display:block}
+
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(48px,7vw,84px);font-weight:500;letter-spacing:-.01em;color:#fff}
+.hero .lead{font-size:18px;max-width:34em;margin-top:18px;color:rgba(255,255,255,.9)}
+.hero img{width:100%;height:auto;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{font-size:13px;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 12px;color:rgba(255,255,255,.8);font-family:"Roboto",sans-serif}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+
+.chead{display:flex;align-items:baseline;gap:18px;padding-bottom:18px;border-bottom:2px solid var(--ink);margin-bottom:28px}
+.noche .chead{border-bottom-color:rgba(255,255,255,.55)}
+.chead .n{font-size:clamp(40px,5vw,56px);font-weight:300;color:var(--dorado);line-height:1}
+.chead h2{font-size:clamp(28px,3.4vw,40px);font-weight:400}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1.25fr);gap:clamp(20px,3vw,44px)}
+.cols.two{grid-template-columns:minmax(0,1fr) minmax(0,2.5fr)}
+@media(max-width:960px){.cols,.cols.two{grid-template-columns:1fr}}
+.thesis{font-weight:500;color:var(--doradoD);font-size:19px;line-height:1.45}
+.thesis p{margin-bottom:.8em}
+.thesis .plain{font-weight:300;color:var(--ink);font-size:17px}
+h3{font-size:clamp(20px,2vw,24px);font-weight:500;line-height:1.2;color:var(--ink);margin:0 0 12px}
+h3.k{font-size:clamp(22px,2.4vw,28px);color:var(--doradoD)}
+.noche h3,.noche h3.k{color:#fff}
+.noche h3.k{color:var(--doradoL)}
+.blk{margin-bottom:26px}
+.quote{font-size:clamp(22px,2.6vw,30px);font-weight:300;line-height:1.3;border-left:4px solid var(--dorado);padding-left:20px;margin:6px 0 24px}
+.pull{font-weight:500;font-size:20px;line-height:1.4}
+ul.gt{list-style:none;padding:0;margin:0}
+ul.gt li{padding-left:20px;position:relative;margin-bottom:10px}
+ul.gt li::before{content:"";position:absolute;left:0;top:.45em;width:5px;height:14px;background:var(--dorado)}
+.noche ul.gt li::before{background:var(--doradoL)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:860px){.g3{grid-template-columns:1fr}}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:18px 20px;border-top:4px solid var(--dorado)}
+.noche .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18);border-top-color:var(--dorado);color:#fff}
+.card h4{font-size:19px;font-weight:500;margin-bottom:8px}
+.card .num{font-size:18px;color:var(--doradoD);font-weight:700;margin-bottom:6px}
+.noche .card .num{color:var(--doradoL)}
+.card p{margin:0;color:var(--mute)}
+.noche .card p{color:rgba(255,255,255,.86)}
+.ppp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:860px){.ppp{grid-template-columns:1fr}}
+.ppp .card{border-top:6px solid var(--dorado);background:var(--soft)}
+.pcq{font-size:clamp(28px,3vw,36px)!important;font-weight:500;color:var(--doradoD)!important;margin-bottom:12px!important}
+.centerq{text-align:center}
+
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:clamp(17px,1.8vw,22px);line-height:1.25;color:var(--ink);font-weight:500;border-bottom:2px solid var(--ink);padding:8px 10px}
+td{border-bottom:1px solid var(--line);padding:12px 10px;vertical-align:top}
+
+.wr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.wr>div{border-radius:6px;padding:16px 18px}
+.ok{background:#EEEBDD}.no{background:#F4E4E0}
+.wr h4{font-size:13px;margin-bottom:8px;letter-spacing:.02em;font-family:"Roboto",sans-serif;font-weight:700}
+.wr p{font-size:18px;margin:0 0 6px}
+.no p{text-decoration:line-through;text-decoration-color:#b03a2e}
+@media(max-width:700px){.wr{grid-template-columns:1fr}}
+.bio{background:var(--bg);border:1px solid var(--line);border-left:6px solid var(--dorado);border-radius:6px;padding:22px 24px}
+.bio h4{font-size:22px;font-weight:500}.bio .rol{color:var(--mute);margin-bottom:12px}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:14px}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.steps div{border-top:4px solid var(--dorado);background:var(--bg);padding:14px 14px 12px;border-radius:4px}
+.steps b{display:block;font-weight:500;font-size:18px;color:var(--doradoD);margin-bottom:6px}
+.steps span{font-size:15px;color:var(--mute)}
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+@media(max-width:1000px){.five{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.five{grid-template-columns:1fr}}
+.five .card{border-top:4px solid var(--dorado)}
+.five .card h4{font-size:19px}
+.five ul{margin:8px 0 0;padding-left:18px;color:var(--mute);font-size:15px}
+.five li{margin-bottom:4px}
+
+.spec{margin:0}.spec .plate{background:#fff;border:1px solid var(--line);border-radius:6px;padding:clamp(20px,4vw,48px);display:grid;place-items:center}
+.plate.dk{background:var(--negro);border-color:var(--negro)}
+.plate.ch{background:var(--soft)}
+.spec img,.figw img{width:100%;height:auto;display:block}
+.spec figcaption,.figw figcaption{font-size:14px;color:var(--mute);margin-top:10px;font-family:"Roboto",sans-serif}
+.spec figcaption b,.figw figcaption b{color:var(--ink)}
+.specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:860px){.specs{grid-template-columns:1fr}}
+.specs2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media(max-width:700px){.specs2{grid-template-columns:1fr}}
+.figw{margin:0}.figw img{border-radius:6px;border:1px solid var(--line)}
+.rule{display:flex;flex-wrap:wrap;gap:10px;font-size:13px;font-weight:700;margin-top:16px;font-family:"Roboto",sans-serif}
+.rule span{border:1px solid #b03a2e;color:#b03a2e;border-radius:4px;padding:4px 10px}
+.namebox{font-size:clamp(26px,3.4vw,40px);font-weight:500;margin:6px 0}
+.pal4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:860px){.pal4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.scale{border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.scale div{height:38px;display:flex;align-items:center;padding:0 12px;font-size:12px;font-family:"Roboto",sans-serif;font-variant-numeric:tabular-nums}
+.scale h4{font-size:15px;padding:10px 12px;background:var(--bg);font-weight:500}
+.mainc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:22px}
+@media(max-width:860px){.mainc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sw{display:flex;gap:12px;align-items:center}.sw i{flex:none;width:56px;height:56px;border-radius:50%;border:1px solid var(--line)}
+.sw div{font-size:13px;line-height:1.5;font-family:"Roboto",sans-serif}.sw b{font-size:15px;display:block;font-weight:500}
+.type{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end}
+.type .aa{font-size:clamp(90px,14vw,170px);font-weight:500;line-height:.9;color:var(--doradoD)}
+.type .w div{border-bottom:1px solid var(--line);padding:8px 0;display:flex;justify-content:space-between;gap:12px;font-family:"Roboto",sans-serif}
+@media(max-width:700px){.type{grid-template-columns:1fr}}
+.typebar{margin-top:24px;background:var(--negro);color:#fff;border-radius:6px;padding:22px 26px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.typebar b{font-size:24px;font-weight:500}.typebar span{font-size:20px;font-weight:300;display:block}.typebar em{font-style:normal;font-size:44px;color:var(--dorado);font-weight:500}
+footer{background:var(--negro);color:#e9e9e9}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:start}
+footer a{color:var(--doradoL)}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
+:focus-visible{outline:3px solid var(--dorado);outline-offset:2px}
+.dlg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:16px;margin-top:12px}
+.dlc{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.dlp{height:150px;display:grid;place-items:center;padding:18px;background:#fff;background-image:linear-gradient(45deg,#f3f2ef 25%,transparent 25%),linear-gradient(-45deg,#f3f2ef 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#f3f2ef 75%),linear-gradient(-45deg,transparent 75%,#f3f2ef 75%);background-size:16px 16px;background-position:0 0,0 8px,8px -8px,-8px 0}
+.dlp.dk{background-color:var(--negro);background-image:none;padding:10px}
+.dlp{overflow:hidden}.dlp img{width:100%;height:114px;object-fit:contain;display:block}.dlp.dk img{height:130px}
+.dln{padding:10px 14px 4px;font-size:14px;font-weight:500}
+.dlb{display:flex;gap:6px;padding:8px 14px 14px;margin-top:auto}
+.dlb a{flex:1;text-align:center;text-decoration:none;font-size:13px;font-weight:700;border:1px solid var(--doradoD);color:var(--doradoD);border-radius:4px;padding:8px 0;min-height:36px;font-family:"Roboto",sans-serif}
+.dlb a:hover{background:var(--doradoD);color:#fff}
+.dlall{display:inline-block;margin-top:8px;background:var(--negro);color:#fff!important;text-decoration:none;font-weight:500;padding:12px 22px;border-radius:4px}
+.dlall:hover{background:var(--grafito)}
+.mock{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,48px);align-items:center}
+.mock img{width:100%;height:auto;display:block;border-radius:6px}
+@media(max-width:760px){.mock{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="top">
+ <div class="topin">
+  <a class="mark" href="#inicio"><img src="descargas/onix-masterbrand-gris.svg" alt="">Brandbook</a>
+  <nav class="chap" id="nav" aria-label="Capítulos">
+   <a href="#manifiesto">Manifiesto</a>
+   <a href="#cultura">Cultura</a>
+   <a href="#proposito"><b>1</b>Propósito</a>
+   <a href="#posicionamiento"><b>2</b>Posicionamiento</a>
+   <a href="#publicos"><b>3</b>A quién le hablamos</a>
+   <a href="#promesa"><b>4</b>Promesa</a>
+   <a href="#oferta"><b>5</b>Oferta</a>
+   <a href="#voz"><b>6</b>Voz y lenguaje</a>
+   <a href="#historia"><b>7</b>Historia</a>
+   <a href="#identidad"><b>8</b>Identidad visual</a>
+   <a href="#descargas">Descargas</a>
+  </nav>
+  <a class="fksc" href="https://fksc.com.ar" title="FKSC | Comunicación Estratégica"><img src="assets/fksc-brujula.png" alt="FKSC | Comunicación Estratégica"></a>
+ </div>
+</header>
+
+<main>
+
+<section class="band noche" id="inicio">
+ <div class="wrap hero">
+  <div>
+   <h1>Brandbook</h1>
+   <p class="lead">El objetivo de&nbsp;este manual es que cada comunicación de&nbsp;Onix se reconozca como propia y diga lo mismo: una propuesta, una publicación, un brochure, una charla o una conversación con&nbsp;un candidato. La coherencia se juega en&nbsp;los detalles, y de&nbsp;ahí depende la confianza que una organización despierta en&nbsp;quien la evalúa.</p>
+   <p class="lead" style="margin-top:8px">Este manual también es una guía para&nbsp;quien representa a&nbsp;Onix: su equipo, sus colegas y sus aliados. Todos deben seguir las mismas directrices, sin&nbsp;importar el medio.</p>
+   <div class="chips"><span class="chip">Versión 1 · diciembre 2026</span></div>
+  </div>
+  <div><img src="descargas/onix-masterbrand-dorado.svg" alt="Masterbrand de Onix | Talent &amp; Growth"></div>
+ </div>
+</section>
+
+<section class="band noche" id="manifiesto">
+ <div class="wrap cols two">
+  <div><h2 style="font-size:clamp(28px,3.4vw,40px);font-weight:400">Manifiesto</h2><p style="margin-top:6px;font-size:clamp(20px,2.2vw,26px);font-weight:500;color:var(--doradoL)">Onix | Talent &amp; Growth</p></div>
+  <div style="font-size:17px;max-width:44em">
+   <p>Conocemos el momento en&nbsp;que una organización deja de&nbsp;crecer al&nbsp;ritmo de&nbsp;sus decisiones. Las ideas están, el equipo está, el plan está escrito. Y aun así algo se traba: una decisión que nadie termina de&nbsp;ejecutar, una estructura que no acompaña el crecimiento, un liderazgo que llega tarde o no llega.</p>
+   <p>Durante veinte años leímos personas para&nbsp;entender organizaciones. Aprendimos que el problema rara vez está en&nbsp;el papel. Está en&nbsp;quién sostiene la estrategia, en&nbsp;cómo se la acompaña y en&nbsp;si alguien se queda a&nbsp;ver si funciona.</p>
+   <p>El crecimiento, el desarrollo y el éxito de&nbsp;las empresas y de&nbsp;sus negocios se apoyan de&nbsp;forma imprescindible en&nbsp;el crecimiento de&nbsp;las personas que las integran. Por eso nuestro foco es Talent &amp; Growth: cada proceso, cada iteración y cada herramienta, incluida la inteligencia artificial, se diseña con&nbsp;foco en&nbsp;las personas.</p>
+   <p>Creemos que las empresas crecen cuando crecen las personas que las sostienen. Por eso no nos alcanza con&nbsp;entregar un informe y retirarnos. Un informe no mueve una organización. Las personas, sí.</p>
+   <p>Pensamos con&nbsp;cada cliente el próximo movimiento antes de&nbsp;proponerlo. Nos sumamos a&nbsp;su operación sin&nbsp;ocupar el lugar de&nbsp;nadie: quien dirige decide, y nosotros estamos para&nbsp;que esa decisión llegue a&nbsp;buen puerto.</p>
+   <p>Nos sentamos del&nbsp;mismo lado de&nbsp;la mesa y nos quedamos a&nbsp;ejecutar, con&nbsp;confianza, entusiasmo y compromiso.</p>
+   <p class="pull" style="margin-top:20px;color:var(--doradoL);font-size:clamp(24px,2.8vw,32px);line-height:1.25">Las empresas crecen cuando crecen las personas que las sostienen.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="cultura">
+ <div class="wrap">
+  <div class="chead"><div><h2>Pilares de&nbsp;marca Onix | Talent &amp; Growth</h2></div></div>
+  <div class="cols two">
+   <div class="thesis"><p>Nuestra cultura refleja quiénes somos, cómo pensamos y la manera en&nbsp;que elegimos trabajar.</p><p class="plain">Creemos en&nbsp;el valor de&nbsp;las personas, en&nbsp;las relaciones construidas sobre&nbsp;la confianza y en&nbsp;la capacidad de&nbsp;transformar ideas en&nbsp;resultados.</p></div>
+   <div><p>Nos impulsa acompañar el crecimiento de&nbsp;las organizaciones, aportando experiencia, compromiso y una mirada estratégica que integra personas y negocios.</p><p>Estos valores guían nuestras decisiones, nuestra forma de&nbsp;trabajar en&nbsp;equipo y los vínculos que construimos con&nbsp;clientes, candidatos y aliados.</p></div>
+  </div>
+  <div class="g3" style="margin-top:28px">
+   <div class="card"><div class="num">1</div><h4>Criterio</h4><p style="color:var(--ink);font-weight:500;margin-bottom:8px">Pensamos estratégicamente, actuamos con&nbsp;fundamento.</p><p>Escuchamos, analizamos y comprendemos cada contexto para&nbsp;aportar soluciones relevantes. Combinamos experiencia, conocimiento y visión de&nbsp;negocio para&nbsp;tomar decisiones que generen valor.</p></div>
+   <div class="card"><div class="num">2</div><h4>Compromiso</h4><p style="color:var(--ink);font-weight:500;margin-bottom:8px">Nos involucramos, acompañamos y hacemos que las cosas sucedan.</p><p>Asumimos cada desafío con&nbsp;responsabilidad y dedicación. Trabajamos junto a&nbsp;nuestros clientes y equipos, dando continuidad a&nbsp;las decisiones y acompañando su implementación para&nbsp;alcanzar resultados sostenibles.</p></div>
+   <div class="card"><div class="num">3</div><h4>Confianza e integridad</h4><p style="color:var(--ink);font-weight:500;margin-bottom:8px">Construimos relaciones sólidas desde&nbsp;el respeto y la transparencia.</p><p>Actuamos con&nbsp;ética, profesionalismo y discreción. Cuidamos la información, las relaciones y los compromisos que asumimos, generando vínculos de&nbsp;confianza a&nbsp;largo plazo.</p></div>
+   <div class="card"><div class="num">4</div><h4>Personas primero</h4><p style="color:var(--ink);font-weight:500;margin-bottom:8px">Creemos en&nbsp;las personas como protagonistas del&nbsp;crecimiento.</p><p>Valoramos el talento, las capacidades y la singularidad de&nbsp;cada persona. Promovemos relaciones basadas en&nbsp;el respeto, la escucha y el desarrollo, reconociendo que los mejores resultados se construyen con&nbsp;las personas.</p></div>
+   <div class="card"><div class="num">5</div><h4>Flexibilidad y cercanía</h4><p style="color:var(--ink);font-weight:500;margin-bottom:8px">Nos adaptamos a&nbsp;cada desafío manteniendo la excelencia.</p><p>Comprendemos que cada organización tiene su propia identidad, cultura y momento de&nbsp;evolución. Trabajamos con&nbsp;cercanía, creatividad y capacidad de&nbsp;adaptación para&nbsp;desarrollar soluciones que respondan a&nbsp;sus necesidades.</p></div>
+   <div class="card"><div class="num">6</div><h4>Evolución continua</h4><p style="color:var(--ink);font-weight:500;margin-bottom:8px">Aprendemos, innovamos y nos transformamos.</p><p>Promovemos la curiosidad, el aprendizaje y la búsqueda permanente de&nbsp;nuevas oportunidades. Evolucionamos como equipo para&nbsp;anticiparnos a&nbsp;los desafíos y aportar nuevas perspectivas a&nbsp;las organizaciones que acompañamos.</p></div>
+  </div>
+  <div class="blk" style="margin-top:26px;background:var(--negro);color:#fff;border-radius:6px;padding:22px 26px">
+   <p style="font-size:13px;letter-spacing:.08em;color:var(--doradoL);font-family:'Roboto',sans-serif;font-weight:700;margin-bottom:8px">NUESTRA ESENCIA</p>
+   <p class="pull" style="color:var(--doradoL);margin:0">Pensamos con&nbsp;criterio. Actuamos con&nbsp;compromiso. Construimos confianza. Valoramos a&nbsp;las personas. Evolucionamos junto a&nbsp;nuestros clientes.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <div class="chead"><div><h2 style="font-size:clamp(26px,3vw,34px);font-weight:400">Un viaje en&nbsp;ascensor…</h2><p style="margin-top:8px;color:var(--mute)">Lo que hacemos, contado en&nbsp;treinta segundos.</p></div></div>
+  <div class="cols">
+   <div><h3 class="k">Qué somos y para&nbsp;quién…</h3><p class="quote" style="font-size:20px">«Somos un partner de&nbsp;estrategia organizacional integrada. Acompañamos a&nbsp;dueños, directores y áreas de&nbsp;personas a&nbsp;decidir y ejecutar lo que sostiene su negocio: a&nbsp;transformarlo y a&nbsp;hacerlo crecer con&nbsp;criterio, a&nbsp;incorporar talento, desarrollar equipos y ordenar la operación».</p></div>
+   <div style="grid-column:span 2"><h3 class="k">Cómo lo hacemos y qué nos distingue…</h3><p class="quote" style="font-size:20px">«Con cada cliente recorremos los mismos cinco pasos».</p>
+    <div class="steps">
+     <div><b>Comprendemos.</b><span>Entendemos el negocio, su cultura, sus personas, sus desafíos y el contexto.</span></div>
+     <div><b>Diseñamos.</b><span>Desarrollamos estrategias y soluciones adaptadas a&nbsp;cada organización.</span></div>
+     <div><b>Integramos.</b><span>Conectamos talento, experiencia y recursos para&nbsp;potenciar capacidades.</span></div>
+     <div><b>Implementamos.</b><span>Acompañamos la ejecución, gestionamos compromisos y damos seguimiento a&nbsp;los resultados.</span></div>
+     <div><b>Evolucionamos.</b><span>Incorporamos aprendizajes, innovación y nuevas herramientas para&nbsp;impulsar la mejora continua.</span></div>
+    </div>
+   </div>
+  </div>
+  <p style="max-width:52em;color:var(--mute);font-size:15px;margin-top:22px">Todo empieza en&nbsp;la búsqueda, el acompañamiento y el desarrollo de&nbsp;talentos, integrados a&nbsp;la empresa y a&nbsp;su negocio. Y en&nbsp;el uso de&nbsp;la inteligencia artificial, siempre al&nbsp;servicio de&nbsp;las personas, de&nbsp;su desarrollo integral y del&nbsp;crecimiento del&nbsp;negocio que resulta de&nbsp;ese desarrollo.</p>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <div class="chead"><div><h2>Por qué · Cómo · Qué</h2></div></div>
+  <div class="ppp">
+   <div class="card"><div class="num pcq">Por qué</div><h4>Creemos que el crecimiento de&nbsp;las organizaciones se construye a&nbsp;partir del&nbsp;desarrollo de&nbsp;las personas, la visión estratégica y la capacidad de&nbsp;transformar decisiones en&nbsp;resultados.</h4><p style="margin-top:12px">Nos inspira acompañar a&nbsp;las empresas en&nbsp;sus procesos de&nbsp;crecimiento, transformación y evolución, potenciando sus capacidades y generando nuevas oportunidades de&nbsp;desarrollo.</p><p style="margin-top:10px">Es una convicción sobre&nbsp;el negocio: una estrategia alcanza su potencial cuando cuenta con&nbsp;personas capaces de&nbsp;ejecutarla. Esa convicción orienta cada decisión.</p></div>
+   <div class="card"><div class="num pcq">Cómo</div><h4>Entendemos el desafío y nos sumamos a&nbsp;la estrategia de&nbsp;negocio.</h4><p style="margin-top:12px"><b style="color:var(--ink)">Nuestra forma de&nbsp;generar valor:</b> integramos experiencia, conocimiento y capacidades a&nbsp;través de&nbsp;una metodología de&nbsp;acompañamiento flexible, cercana y orientada a&nbsp;resultados.</p><ul class="gt" style="margin-top:10px"><li><b>Comprendemos.</b> Entendemos el negocio, su cultura, sus personas y sus desafíos y el contexto.</li><li><b>Diseñamos.</b> Desarrollamos estrategias y soluciones adaptadas a&nbsp;cada organización.</li><li><b>Integramos.</b> Conectamos talento, experiencia y recursos para&nbsp;potenciar capacidades.</li><li><b>Implementamos.</b> Acompañamos la ejecución, gestionamos compromisos y damos seguimiento a&nbsp;los resultados.</li><li><b>Evolucionamos.</b> Incorporamos aprendizajes, innovación y nuevas herramientas para&nbsp;impulsar la mejora continua.</li></ul></div>
+   <div class="card"><div class="num pcq">Qué</div><h4>Estrategia organizacional integrada: decisiones de&nbsp;negocio, talento, estructura y experiencias, acompañadas desde&nbsp;la estrategia hasta&nbsp;la operación.</h4><p style="margin-top:12px">Cinco ejes (Decidir, Incorporar, Desarrollar, Operar y Celebrar) que responden a&nbsp;las decisiones que toma un directivo. Juntos forman un único partner para&nbsp;el crecimiento.</p><p style="margin-top:10px;color:var(--doradoD);font-weight:500">Ver «La oferta», capítulo 5.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 1 -->
+<section class="band alt" id="proposito">
+ <div class="wrap">
+  <div class="chead"><span class="n">1</span><div><h2>Propósito de&nbsp;la marca</h2></div></div>
+  <div class="cols">
+   <div class="thesis"><p>Creemos en&nbsp;el potencial de&nbsp;las personas y las organizaciones para&nbsp;crecer, transformarse y evolucionar.</p><p style="margin-top:18px;font-size:13px;letter-spacing:.06em;font-family:'Roboto',sans-serif;font-weight:700;color:var(--doradoD)">NUESTRO PROPÓSITO</p><p class="pull" style="color:var(--doradoD);font-size:22px">Impulsar el crecimiento y la evolución de&nbsp;las organizaciones, conectando estrategia, personas y capacidades para&nbsp;transformar oportunidades en&nbsp;resultados sostenibles.</p></div>
+   <div>
+    <div class="blk"><h3>Cómo lo entendemos</h3>
+     <p>En Onix entendemos el crecimiento como un proceso continuo de&nbsp;desarrollo, aprendizaje y transformación.</p>
+     <p>Creemos que las organizaciones alcanzan su máximo potencial cuando logran conectar su visión estratégica con&nbsp;el talento, las capacidades y el compromiso de&nbsp;las personas que las integran.</p>
+     <p>Cada organización tiene una identidad propia, una historia y oportunidades que la hacen única. Nos inspira comprender esa singularidad, ese ADN, y acompañar su evolución, aportando experiencia, conocimiento y nuevas perspectivas.</p>
+    </div>
+    <div class="blk"><h3>Lo que nos inspira</h3>
+     <p>Nuestra trayectoria nos ha permitido desarrollar una mirada integral del&nbsp;negocio, en&nbsp;la que las personas, la estrategia y la ejecución se complementan para&nbsp;generar resultados sostenibles.</p>
+     <p>Ser parte del&nbsp;crecimiento de&nbsp;las organizaciones, fortaleciendo sus capacidades, potenciando su talento y acompañando las decisiones que construyen su futuro.</p>
+    </div>
+   </div>
+   <div>
+    <div class="blk"><h3>Talent &amp; Growth: nuestra esencia</h3>
+     <p><b>Talent</b> representa a&nbsp;las personas, sus capacidades, su desarrollo y su potencial para&nbsp;transformar organizaciones.</p>
+     <p><b>Growth</b> representa el crecimiento, la evolución y las oportunidades que construimos a&nbsp;partir de&nbsp;una visión estratégica compartida.</p>
+     <p>Juntos expresan nuestra convicción: el talento y la estrategia impulsan el crecimiento cuando se transforman en&nbsp;acción.</p>
+    </div>
+   </div>
+  </div>
+  <div class="blk" style="margin-top:34px"><h3 class="k">Cómo se expresa nuestro propósito</h3>
+   <div class="grid3">
+    <div class="card"><div class="num">1. En nuestra mirada del&nbsp;negocio</div><p>Comprendemos las organizaciones de&nbsp;manera integral, considerando su estrategia, cultura, estructura, procesos y personas.</p></div>
+    <div class="card"><div class="num">2. En las soluciones que desarrollamos</div><p>Integramos experiencia, conocimiento y recursos para&nbsp;diseñar propuestas flexibles, adaptadas a&nbsp;los desafíos y objetivos de&nbsp;cada cliente.</p></div>
+    <div class="card"><div class="num">3. En las relaciones que construimos</div><p>Generamos vínculos basados en&nbsp;la confianza, la cercanía y el compromiso, acompañando a&nbsp;nuestros clientes con&nbsp;profesionalismo y responsabilidad.</p></div>
+    <div class="card"><div class="num">4. En las personas que potenciamos</div><p>Reconocemos el talento como un motor del&nbsp;crecimiento. Conectamos capacidades, desarrollamos liderazgos y promovemos oportunidades de&nbsp;evolución profesional y organizacional.</p></div>
+    <div class="card"><div class="num">5. En nuestra capacidad de&nbsp;ejecución</div><p>Acompañamos la implementación de&nbsp;las soluciones, aportando gestión, seguimiento y orientación a&nbsp;resultados.</p></div>
+    <div class="card"><div class="num">6. En nuestra evolución constante</div><p>Incorporamos nuevas perspectivas, metodologías y tecnologías que nos permiten anticiparnos a&nbsp;los desafíos y acompañar la transformación de&nbsp;las organizaciones.</p></div>
+   </div>
+  </div>
+  <div class="blk" style="margin-top:26px"><p class="quote" style="font-size:24px">Nuestra promesa: acompañar a&nbsp;cada organización desde&nbsp;su propia identidad, aportando la experiencia, las personas y las capacidades necesarias para&nbsp;impulsar su crecimiento.</p></div>
+ </div>
+</section>
+
+<!-- 2 -->
+<section class="band" id="posicionamiento">
+ <div class="wrap">
+  <div class="chead"><span class="n">2</span><div><h2>Posicionamiento</h2></div></div>
+  <div class="cols">
+   <div class="thesis"><p>Qué lugar queremos ocupar en&nbsp;la cabeza del&nbsp;otro.</p><p class="plain">Para dueños, directores y áreas de&nbsp;personas de&nbsp;organizaciones en&nbsp;crecimiento, nosotros somos el partner que se queda a&nbsp;ejecutar: experiencia de&nbsp;nivel dirección, de&nbsp;forma flexible, integrada a&nbsp;la operación y sostenida hasta&nbsp;que la decisión funciona.</p></div>
+   <div><h3>Categoría: estrategia organizacional integrada</h3><p>Onix proyecta una identidad sólida, moderna, cercana y estratégica.</p><p>Transmitimos confianza desde&nbsp;nuestra experiencia, entusiasmo desde&nbsp;nuestra capacidad de&nbsp;transformación y compromiso desde&nbsp;nuestra manera de&nbsp;involucrarnos.</p></div>
+   <div><h3>Tres diferenciales que lo sostienen</h3><ul class="gt"><li><b>Experiencia de&nbsp;nivel dirección, en&nbsp;formato flexible.</b> Acceso a&nbsp;criterio senior sin&nbsp;sumar estructura fija.</li><li><b>Integración a&nbsp;la operación.</b> Seguimiento de&nbsp;cada decisión, con&nbsp;hitos visibles para&nbsp;el cliente.</li><li><b>Veinte años leyendo personas.</b> La mirada sobre&nbsp;talento como base de&nbsp;cualquier decisión de&nbsp;crecimiento.</li></ul></div>
+  </div>
+  <div class="cols two" style="margin-top:20px">
+   <div><h3 class="k">La frontera que cuidamos</h3></div>
+   <div><p class="pull">Onix compite por&nbsp;criterio y por&nbsp;permanencia.</p><p>Si el mercado nos lee como un proveedor de&nbsp;búsquedas o como un servicio de&nbsp;RRHH más, competimos por&nbsp;precio. Por eso trabajamos para&nbsp;que nos reconozcan por&nbsp;la decisión que sostenemos, no por&nbsp;el servicio que entregamos.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- 3 -->
+<section class="band alt" id="publicos">
+ <div class="wrap">
+  <div class="chead"><span class="n">3</span><div><h2>A quién le hablamos</h2></div></div>
+  <div class="cols">
+   <div class="thesis"><p>Nos dirigimos a&nbsp;tres grandes públicos: las organizaciones que acompañamos, las personas que lideran sus decisiones y los profesionales que forman parte de&nbsp;los procesos de&nbsp;talento y desarrollo.</p></div>
+   <div><p>En Onix construimos relaciones con&nbsp;organizaciones y personas que buscan crecer, transformarse y evolucionar. Nuestra comunicación parte de&nbsp;comprender sus necesidades, sus objetivos y el contexto en&nbsp;el que toman decisiones.</p></div>
+   <div><p class="pull" style="font-size:18px">Una misma identidad, diferentes conversaciones.</p><p>Nuestra comunicación se adapta a&nbsp;las necesidades de&nbsp;cada público, manteniendo una identidad común.</p></div>
+  </div>
+
+  <div class="cols two" style="margin-top:30px">
+   <div><h3 class="k">01. Organizaciones clientes</h3><p>Empresas que buscan crecer, transformarse y fortalecer sus capacidades.</p></div>
+   <div>
+    <p>Acompañamos a&nbsp;organizaciones de&nbsp;distintos tamaños, sectores y etapas de&nbsp;desarrollo. Entendemos que sus necesidades no están determinadas únicamente por&nbsp;su dimensión, sino por&nbsp;los desafíos que enfrentan y los objetivos que buscan alcanzar.</p>
+    <div class="cols two" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:10px">
+     <div><h4 style="font-size:17px;font-weight:500;margin-bottom:8px">¿Qué desafíos enfrentan?</h4><ul class="gt" style="font-size:15px"><li>Crecer y expandir sus operaciones.</li><li>Incorporar talento y fortalecer sus equipos.</li><li>Profesionalizar estructuras, procesos y modelos de&nbsp;gestión.</li><li>Optimizar recursos y mejorar la eficiencia operativa.</li><li>Desarrollar liderazgos y capacidades organizacionales.</li><li>Acompañar procesos de&nbsp;transformación y evolución cultural.</li><li>Fortalecer el bienestar, la integración y el compromiso de&nbsp;sus equipos.</li></ul></div>
+     <div><h4 style="font-size:17px;font-weight:500;margin-bottom:8px">¿Cómo las acompañamos?</h4><p style="font-size:15px">Aportamos soluciones especializadas y flexibles que integran consultoría organizacional, atracción y desarrollo de&nbsp;talento, outsourcing, gestión de&nbsp;procesos y experiencias corporativas.</p><p style="font-size:15px">Adaptamos nuestra intervención a&nbsp;las necesidades y objetivos de&nbsp;cada organización, respetando su identidad y su cultura.</p></div>
+    </div>
+   </div>
+  </div>
+
+  <div class="cols two" style="margin-top:30px">
+   <div><h3 class="k">02. Interlocutores y decisores</h3><p>Personas que lideran, gestionan y hacen posibles las decisiones.</p></div>
+   <div>
+    <p>Nos vinculamos con&nbsp;quienes tienen la responsabilidad de&nbsp;impulsar resultados, gestionar recursos, desarrollar equipos y acompañar la evolución de&nbsp;sus organizaciones. Reconocemos que cada interlocutor tiene prioridades y responsabilidades específicas.</p>
+    <div class="grid3" style="margin-top:12px">
+     <div class="card"><h4>Dueños, socios y directores generales</h4><p>Buscan impulsar el crecimiento, fortalecer la organización, profesionalizar su gestión y tomar decisiones que acompañen la estrategia del&nbsp;negocio.</p></div>
+     <div class="card"><h4>Directores y gerentes de&nbsp;Recursos Humanos</h4><p>Necesitan atraer y desarrollar talento, fortalecer liderazgos, gestionar personas, optimizar procesos y acompañar los objetivos de&nbsp;la organización.</p></div>
+     <div class="card"><h4>Directores y gerentes de&nbsp;áreas funcionales</h4><p>Lideran desafíos vinculados con&nbsp;operaciones, logística, administración, finanzas, tecnología, áreas comerciales y otras funciones del&nbsp;negocio.</p></div>
+     <div class="card"><h4>Responsables de&nbsp;compras y contrataciones</h4><p>Participan en&nbsp;la evaluación y selección de&nbsp;proveedores, procurando soluciones confiables, eficientes y alineadas con&nbsp;los estándares y necesidades de&nbsp;la organización.</p></div>
+    </div>
+    <p style="margin-top:14px"><b>¿Cómo nos comunicamos con&nbsp;ellos?</b> Desde una mirada de&nbsp;negocio, comprendiendo sus prioridades y ofreciendo respuestas claras, concretas y adaptadas a&nbsp;sus responsabilidades. Hablamos de&nbsp;objetivos, capacidades, personas, eficiencia, calidad de&nbsp;servicio y resultados.</p>
+   </div>
+  </div>
+
+  <div class="cols two" style="margin-top:30px">
+   <div><h3 class="k">03. Profesionales y candidatos</h3><p>Personas que buscan nuevas oportunidades y desarrollo profesional.</p></div>
+   <div>
+    <p>Los profesionales y candidatos forman parte esencial del&nbsp;ecosistema de&nbsp;Onix. Nos vinculamos con&nbsp;personas de&nbsp;diferentes especialidades, niveles de&nbsp;experiencia y momentos de&nbsp;desarrollo profesional.</p>
+    <div class="cols two" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:10px">
+     <div><h4 style="font-size:17px;font-weight:500;margin-bottom:8px">¿Qué buscan?</h4><ul class="gt" style="font-size:15px"><li>Acceder a&nbsp;nuevas oportunidades laborales.</li><li>Desarrollar sus capacidades y proyectar su carrera.</li><li>Encontrar organizaciones compatibles con&nbsp;sus intereses y expectativas.</li><li>Participar en&nbsp;procesos de&nbsp;selección claros y respetuosos.</li><li>Recibir orientación y acompañamiento durante etapas de&nbsp;transición laboral.</li></ul></div>
+     <div><h4 style="font-size:17px;font-weight:500;margin-bottom:8px">¿Cómo los acompañamos?</h4><p style="font-size:15px">A través de&nbsp;procesos de&nbsp;evaluación, selección, desarrollo y transición profesional, promovemos experiencias basadas en&nbsp;el respeto, la confidencialidad, la comunicación clara y el reconocimiento de&nbsp;las capacidades de&nbsp;cada persona.</p><p style="font-size:15px">Valoramos la singularidad de&nbsp;cada trayectoria y entendemos que detrás de&nbsp;cada proceso hay personas, expectativas y proyectos de&nbsp;futuro.</p></div>
+    </div>
+   </div>
+  </div>
+
+  <div class="blk" style="margin-top:30px"><div class="card" style="border-top-color:var(--doradoD)"><h4>Pertenencia</h4><p>Quien elige a&nbsp;Onix busca pertenecer a&nbsp;un equipo que lo entiende. Por eso la audiencia no se divide en&nbsp;compartimentos: empresas, áreas de&nbsp;personas, candidatos y ejecutivos forman parte de&nbsp;una misma red de&nbsp;confianza.</p><p style="margin-top:10px">Con las organizaciones, hablamos de&nbsp;crecimiento, transformación, eficiencia y desarrollo de&nbsp;capacidades. Con quienes toman decisiones, hablamos de&nbsp;desafíos concretos, soluciones viables, recursos y resultados. Con los profesionales y candidatos, hablamos de&nbsp;oportunidades, desarrollo, confianza y futuro. En todos los casos, comunicamos desde&nbsp;la experiencia, el profesionalismo y la cercanía que caracterizan a&nbsp;Onix.</p></div></div>
+ </div>
+</section>
+
+<!-- 4 -->
+<section class="band" id="promesa">
+ <div class="wrap">
+  <div class="chead"><span class="n">4</span><div><h2>Promesa de&nbsp;valor</h2></div></div>
+  <div class="cols">
+   <div class="thesis"><p>El valor que generamos en&nbsp;cada organización.</p><p class="plain">En Onix combinamos experiencia, visión estratégica y conocimiento del&nbsp;negocio para&nbsp;desarrollar soluciones que responden a&nbsp;las necesidades de&nbsp;cada organización.</p></div>
+   <div>
+    <h3>Nuestra promesa</h3>
+    <p>Integramos estrategia, personas y capacidades para&nbsp;acompañar a&nbsp;las organizaciones en&nbsp;sus desafíos de&nbsp;crecimiento, transformación y evolución, convirtiendo sus objetivos en&nbsp;acciones y resultados sostenibles.</p>
+    <p>Construimos relaciones de&nbsp;confianza a&nbsp;largo plazo, trabajando de&nbsp;manera cercana y colaborativa, con&nbsp;compromiso, profesionalismo y orientación a&nbsp;resultados. Nuestra propuesta integra una mirada estratégica con&nbsp;capacidad de&nbsp;implementación, acompañando tanto las decisiones de&nbsp;negocio como los procesos y las personas que permiten llevarlas adelante.</p>
+   </div>
+   <div>
+    <h3>Lo que nos distingue</h3>
+    <ul class="gt"><li><b>Visión estratégica.</b> Comprendemos el negocio y su contexto para&nbsp;identificar oportunidades, desafíos y decisiones que impulsen su desarrollo.</li><li><b>Compromiso con&nbsp;los resultados.</b> Convertimos las estrategias en&nbsp;acciones concretas, aportando gestión, seguimiento y capacidad de&nbsp;ejecución.</li><li><b>Confianza y profesionalismo.</b> Construimos relaciones sólidas, basadas en&nbsp;la experiencia, la transparencia, la confidencialidad y el respeto.</li></ul>
+   </div>
+  </div>
+
+  <div class="g3" style="margin-top:34px">
+   <div class="card"><div class="num">Talento y desarrollo humano</div><p>Conectamos capacidades, potenciamos personas y fortalecemos equipos para&nbsp;acompañar el crecimiento organizacional.</p></div>
+   <div class="card"><div class="num">Flexibilidad y cercanía</div><p>Diseñamos soluciones a&nbsp;medida, respetando la identidad, la cultura y las necesidades de&nbsp;cada cliente.</p></div>
+   <div class="card"><div class="num">Evolución e innovación</div><p>Incorporamos nuevas perspectivas, metodologías y tecnologías para&nbsp;acompañar la transformación y generar oportunidades de&nbsp;crecimiento.</p></div>
+  </div>
+
+  <div class="cols two" style="margin-top:28px">
+   <div><h3 class="k">Qué buscamos generar</h3></div>
+   <div><p class="pull">Organizaciones más sólidas, capaces de&nbsp;evolucionar y alcanzar sus objetivos.</p><p>La integración de&nbsp;visión estratégica, capacidades especializadas y ejecución adaptada a&nbsp;cada organización es la forma en&nbsp;que demostramos nuestro compromiso con&nbsp;cada decisión.</p></div>
+  </div>
+
+  <div class="cols two" style="margin-top:20px">
+   <div><h3 class="k">Promesas por&nbsp;audiencia</h3></div>
+   <div class="grid3">
+    <div class="card"><div class="num">Empresas</div><p>Nos sumamos a&nbsp;su operación con&nbsp;experiencia de&nbsp;nivel dirección, sin&nbsp;sumar estructura fija.</p></div>
+    <div class="card"><div class="num">Áreas de&nbsp;personas</div><p>Un partner que entiende el negocio, no solo el proceso.</p></div>
+    <div class="card"><div class="num">Candidatos</div><p>Nos ocupamos de&nbsp;la transición y de&nbsp;la siguiente oportunidad con&nbsp;el mismo criterio con&nbsp;el que cuidamos a&nbsp;la empresa.</p></div>
+   </div>
+  </div>
+
+  <div class="blk" style="margin-top:34px"><h3 class="k">Nuestro compromiso</h3><p class="quote" style="font-size:24px">Acompañar a&nbsp;cada cliente con&nbsp;una mirada integral, aportando la experiencia, los recursos y las capacidades que necesita para&nbsp;alcanzar sus objetivos, respetando su identidad y construyendo relaciones sostenibles en&nbsp;el tiempo.</p></div>
+
+  <div class="blk" style="margin-top:20px"><h3 class="k">Compromisos verificables</h3><p>En Onix construimos relaciones basadas en&nbsp;la confianza, el profesionalismo y el compromiso con&nbsp;los objetivos de&nbsp;nuestros clientes.</p>
+   <div class="five">
+    <div class="card"><div class="num">1</div><h4>Comprensión del&nbsp;negocio</h4><p>Nos comprometemos a&nbsp;entender antes de&nbsp;proponer. Escuchamos y analizamos las necesidades de&nbsp;cada organización, considerando sus objetivos, su contexto, su cultura y las personas involucradas. Cada propuesta parte de&nbsp;una comprensión clara del&nbsp;desafío que buscamos acompañar.</p></div>
+    <div class="card"><div class="num">2</div><h4>Experiencia y profesionalismo</h4><p>Nos comprometemos a&nbsp;aportar las capacidades adecuadas para&nbsp;cada desafío. Asignamos profesionales con&nbsp;los conocimientos, la experiencia y las competencias pertinentes. Trabajamos con&nbsp;criterio profesional, responsabilidad, confidencialidad y estándares de&nbsp;calidad acordes con&nbsp;los compromisos asumidos.</p></div>
+    <div class="card"><div class="num">3</div><h4>Soluciones a&nbsp;medida</h4><p>Nos comprometemos a&nbsp;adaptar nuestras soluciones a&nbsp;cada organización. Diseñamos propuestas considerando las necesidades, los objetivos y el momento de&nbsp;cada cliente. Integramos recursos, equipos y metodologías de&nbsp;manera flexible, respetando su identidad y procurando que cada solución sea viable y sostenible.</p></div>
+    <div class="card"><div class="num">4</div><h4>Cercanía y comunicación</h4><p>Nos comprometemos a&nbsp;construir relaciones claras, cercanas y confiables. Establecemos canales de&nbsp;comunicación, referentes y responsabilidades definidos para&nbsp;cada proyecto. Promovemos un vínculo de&nbsp;trabajo colaborativo, basado en&nbsp;la transparencia, la disponibilidad acordada y el respeto por&nbsp;las personas.</p></div>
+    <div class="card"><div class="num">5</div><h4>Compromiso con&nbsp;los resultados</h4><p>Nos comprometemos a&nbsp;acompañar la ejecución y dar seguimiento a&nbsp;nuestros compromisos. Definimos objetivos, responsabilidades y mecanismos de&nbsp;seguimiento acordes con&nbsp;el alcance de&nbsp;cada servicio. Evaluamos avances, comunicamos resultados e identificamos oportunidades de&nbsp;mejora.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 5 -->
+<section class="band alt" id="oferta">
+ <div class="wrap">
+  <div class="chead"><span class="n">5</span><div><h2>La oferta</h2></div></div>
+  <div class="cols">
+   <div class="thesis"><p>Lo que ofrecemos, ordenado como las decisiones que toma un directivo.</p><p class="plain">La búsqueda de&nbsp;talento es la puerta de&nbsp;entrada. Detrás de&nbsp;cada contratación hay un criterio que la sostiene.</p></div>
+   <div><p>Nuestra propuesta se organiza en&nbsp;cinco áreas de&nbsp;especialización que pueden contratarse de&nbsp;manera independiente o combinarse para&nbsp;responder a&nbsp;desafíos de&nbsp;mayor alcance.</p><p>En Onix acompañamos a&nbsp;las organizaciones a&nbsp;través de&nbsp;soluciones que integran visión estratégica, talento, recursos y capacidad de&nbsp;ejecución.</p></div>
+   <div><p class="pull" style="font-size:17px">Cada organización tiene desafíos, prioridades y necesidades diferentes.</p><p>Por eso, nuestras soluciones pueden implementarse de&nbsp;manera individual o integrarse en&nbsp;proyectos que combinan distintas especialidades.</p></div>
+  </div>
+  <div class="five" style="margin-top:28px">
+   <div class="card"><div class="num">01. Decidir</div><h4>Estrategia, consultoría y dirección</h4><p>Aportamos visión estratégica, experiencia ejecutiva y capacidades especializadas para&nbsp;acompañar a&nbsp;las organizaciones en&nbsp;sus decisiones de&nbsp;negocio, procesos de&nbsp;transformación y proyectos de&nbsp;crecimiento.</p><ul><li>Consultoría estratégica y organizacional.</li><li>Diagnóstico y rediseño de&nbsp;estructuras, procesos y modelos de&nbsp;gestión.</li><li>Asesoramiento y acompañamiento en&nbsp;proyectos de&nbsp;transformación.</li><li>Transformación digital e innovación aplicada al&nbsp;negocio.</li></ul></div>
+   <div class="card"><div class="num">02. Incorporar</div><h4>Atracción y selección de&nbsp;talento</h4><p>Identificamos, evaluamos y conectamos profesionales con&nbsp;organizaciones, integrando el conocimiento del&nbsp;negocio, las competencias requeridas y la cultura de&nbsp;cada empresa.</p><ul><li>Executive Search.</li><li>Headhunting y búsquedas especializadas.</li><li>Recruitment y Talent Acquisition.</li><li>Recruitment Process Outsourcing (RPO).</li><li>Evaluación y selección por&nbsp;competencias.</li></ul></div>
+   <div class="card"><div class="num">03. Desarrollar</div><h4>Desarrollo de&nbsp;talento y liderazgo</h4><p>Fortalecemos las capacidades de&nbsp;las personas y los equipos para&nbsp;acompañar su evolución profesional y contribuir al&nbsp;crecimiento organizacional.</p><ul><li>Capacitación y desarrollo profesional.</li><li>Programas de&nbsp;liderazgo y desarrollo directivo.</li><li>Evaluaciones de&nbsp;potencial y assessment.</li><li>Desarrollo de&nbsp;equipos.</li><li>Outplacement y transición de&nbsp;carrera.</li></ul></div>
+   <div class="card"><div class="num">04. Operar</div><h4>Outsourcing y gestión de&nbsp;personas y procesos</h4><p>Integramos equipos, recursos y capacidades operativas para&nbsp;acompañar la gestión de&nbsp;procesos y servicios clave de&nbsp;las organizaciones, mediante modelos flexibles y adaptados a&nbsp;cada necesidad.</p><ul><li>Outsourcing de&nbsp;procesos y servicios.</li><li>Tercerización de&nbsp;personal y equipos operativos.</li><li>Payroll y liquidación de&nbsp;haberes.</li><li>Administración de&nbsp;personal.</li><li>Gestión y soporte operativo.</li></ul></div>
+   <div class="card"><div class="num">05. Celebrar</div><h4>Experiencias, bienestar y cultura</h4><p>Diseñamos y desarrollamos experiencias que fortalecen los vínculos, promueven el bienestar y contribuyen a&nbsp;construir culturas organizacionales positivas.</p><ul><li>Eventos corporativos e institucionales.</li><li>Programas de&nbsp;bienestar organizacional.</li><li>Actividades de&nbsp;integración y team building.</li><li>Experiencias de&nbsp;reconocimiento.</li><li>Iniciativas de&nbsp;cultura y compromiso organizacional.</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<!-- 6 -->
+<section class="band" id="voz">
+ <div class="wrap">
+  <div class="chead"><span class="n">6</span><div><h2>Voz, tono y lenguaje</h2></div></div>
+  <div class="cols">
+   <div class="thesis"><p>Cómo piensa, cómo se vincula y cómo se expresa Onix.</p><p class="plain">La voz es el lugar donde la legitimidad se vuelve visible. Un tono que promete integración sin&nbsp;pedir permiso erosiona la confianza que el propósito construye.</p></div>
+   <div><h3>Personalidad</h3><p>Onix proyecta una identidad sólida, moderna, cercana y estratégica.</p><ul class="gt"><li><b>Cercana:</b> construimos vínculos humanos, escuchamos y comprendemos las necesidades de&nbsp;cada interlocutor.</li><li><b>Flexible:</b> adaptamos nuestro lenguaje y nuestras propuestas a&nbsp;distintos públicos, desafíos y contextos.</li><li><b>Innovadora:</b> transmitimos una mirada actual, abierta a&nbsp;nuevas ideas, tecnologías y oportunidades de&nbsp;evolución.</li></ul></div>
+   <div><h3>Voz y tono</h3><ul class="gt"><li><b>Nuestra voz es estratégica:</b> hablamos desde&nbsp;el conocimiento del&nbsp;negocio, con&nbsp;una visión integral de&nbsp;las organizaciones.</li><li><b>Nuestra voz es profesional:</b> comunicamos con&nbsp;claridad, fundamento, responsabilidad y confianza.</li><li><b>Nuestro tono es seguro, sin&nbsp;arrogancia:</b> transmitimos experiencia y conocimiento con&nbsp;claridad.</li><li><b>Nuestro tono es cercano, sin&nbsp;perder profesionalismo:</b> generamos confianza a&nbsp;través de&nbsp;una comunicación respetuosa y humana.</li></ul></div>
+  </div>
+
+  <div class="cols" style="margin-top:34px">
+   <div><h3>Positivo, sin&nbsp;exageraciones</h3><p>Destacamos oportunidades, capacidades y soluciones, evitando promesas absolutas.</p></div>
+   <div><h3>Directo, sin&nbsp;simplificar en&nbsp;exceso</h3><p>Utilizamos un lenguaje claro, concreto y orientado a&nbsp;la acción.</p></div>
+   <div><h3>Lenguaje</h3><p>Usamos verbos de&nbsp;acción, frases cortas y ejemplos concretos. Cuando aparece un término técnico, se explica una vez, en&nbsp;claro.</p></div>
+  </div>
+  <div class="g3" style="margin-top:20px">
+   <div class="card"><div class="num">Integración</div><p>«Nos integramos a&nbsp;los desafíos de&nbsp;cada cliente, aportando las capacidades necesarias para&nbsp;alcanzar sus objetivos.»</p></div>
+   <div class="card"><div class="num">Procesos</div><p>«Acompañamos cada desafío con&nbsp;compromiso, seguimiento y orientación a&nbsp;resultados.»</p></div>
+   <div class="card"><div class="num">Servicios</div><p>«Integramos soluciones de&nbsp;personas, procesos y organización con&nbsp;una visión de&nbsp;negocio.»</p></div>
+  </div>
+  <div class="g3" style="margin-top:16px">
+   <div class="card"><div class="num">Búsqueda</div><p>«Cada búsqueda responde a&nbsp;una decisión de&nbsp;negocio y se integra a&nbsp;la estrategia del&nbsp;cliente.»</p></div>
+  </div>
+
+  <div class="cols two" style="margin-top:34px">
+   <div><h3 class="k">Persona verbal</h3></div>
+   <div>
+    <p>Primera persona del&nbsp;plural en&nbsp;toda la comunicación institucional: nos sumamos, pensamos, nos quedamos. El sujeto de&nbsp;las decisiones es una persona. Decide quien dirige, y a&nbsp;esa persona le hablamos.</p>
+    <p>El registro es neutro: sin&nbsp;voseo ni tuteo. La promesa y las bajadas se escriben en&nbsp;primera persona del&nbsp;plural. RRHH es la herramienta, no el destino.</p>
+   </div>
+  </div>
+  <div class="cols two" style="margin-top:20px">
+   <div><h3 class="k">Cómo nos nombramos</h3></div>
+   <div>
+    <p>La firma se escribe <b>Onix | Talent &amp; Growth</b>. En texto corrido, el nombre se escribe con&nbsp;inicial mayúscula, y las mayúsculas quedan reservadas para&nbsp;el isologotipo (ver capítulo 8).</p>
+    <p>Para hablar del&nbsp;equipo usamos «equipo». Para los colegas y aliados con&nbsp;los que trabajamos, «red». Para las personas que lo integran, «integrantes».</p>
+   </div>
+  </div>
+  <div class="cols two" style="margin-top:20px">
+   <div><h3 class="k">Léxico</h3></div>
+   <div>
+    <p><b>Palabras que nos representan:</b> decidir, ejecutar, acompañar, sostener, criterio, presencia, hitos, contexto, permanencia, personas, crecimiento, integración, confianza, compromiso y evolución.</p>
+    <p><b>Evitamos las fórmulas grandilocuentes:</b> priorizamos la claridad, la cercanía y la precisión.</p>
+   </div>
+  </div>
+
+  <div class="blk" style="margin-top:34px"><h3 class="k">Frases candidatas para&nbsp;piezas</h3>
+   <div class="g3">
+    <div class="card"><p class="quote" style="font-size:22px;margin:0">«Nos sumamos a&nbsp;la operación del&nbsp;cliente.»</p></div>
+    <div class="card"><p class="quote" style="font-size:22px;margin:0">«Experiencia de&nbsp;nivel dirección, de&nbsp;forma flexible.»</p></div>
+    <div class="card"><p class="quote" style="font-size:22px;margin:0">«Leer el tablero antes de&nbsp;dar el próximo paso.»</p></div>
+   </div>
+  </div>
+
+  <div class="blk" style="margin-top:34px"><h3 class="k">Las reglas de&nbsp;oro</h3>
+   <div class="five" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))">
+    <div class="card"><div class="num">01</div><p>Prometemos lo que depende de&nbsp;nosotros: criterio, presencia y claridad para&nbsp;decidir.</p></div>
+    <div class="card"><div class="num">02</div><p>Protegemos a&nbsp;cada cliente y a&nbsp;cada candidato. Los casos se cuentan sin&nbsp;nombres ni cifras que permitan identificarlos.</p></div>
+    <div class="card"><div class="num">03</div><p>Cada dato tiene fuente verificable. Un número con&nbsp;respaldo fortalece la confianza.</p></div>
+    <div class="card"><div class="num">04</div><p>Cada frase es propia de&nbsp;Onix. Escribimos con&nbsp;palabras que reflejan cómo pensamos y trabajamos con&nbsp;cada cliente.</p></div>
+    <div class="card"><div class="num">05</div><p>Informamos con&nbsp;claridad para&nbsp;decidir mejor, con&nbsp;un tono sereno y firme.</p></div>
+    <div class="card"><div class="num">06</div><p>Hablamos de&nbsp;crecimiento: decisiones, estructura, liderazgo, personas y acompañamiento. Recursos Humanos es la herramienta; el crecimiento de&nbsp;las personas, el destino.</p></div>
+    <div class="card"><div class="num">07</div><p>Lo que prometemos, lo acompañamos hasta&nbsp;que la decisión funciona.</p></div>
+   </div>
+  </div>
+
+  <div class="blk" style="margin-top:34px"><h3 class="k">Una bio no es un CV</h3>
+   <div class="cols two">
+    <div><p>Una bio cuenta para&nbsp;qué le sirve al&nbsp;cliente lo que alguien hizo.</p><h4 style="font-size:17px;font-weight:500;margin:14px 0 8px">Cómo se redacta</h4><ul class="gt" style="font-size:15px"><li>Primera persona del&nbsp;singular en&nbsp;la web y en&nbsp;LinkedIn. Tercera persona en&nbsp;presentaciones y prensa.</li><li>Tres extensiones: completa (120 a&nbsp;150 palabras) para&nbsp;la web; breve (40 a&nbsp;50 palabras) para&nbsp;propuestas; una línea para&nbsp;firmas de&nbsp;correo y paneles.</li><li>Misma extensión y mismo orden para&nbsp;todos los integrantes. La simetría también comunica: ninguna bio pesa más que Onix.</li></ul></div>
+    <div>
+     <h4 style="font-size:17px;font-weight:500;margin-bottom:10px">La estructura de&nbsp;una bio, en&nbsp;cinco bloques</h4>
+     <ul class="gt" style="font-size:15px"><li><b>01 · La mirada.</b> Una frase que dice qué decisiones acompaña y a&nbsp;quién. Abre con&nbsp;el cliente y con&nbsp;el tipo de&nbsp;decisiones que acompaña.</li><li><b>02 · La prueba.</b> Dos o tres hitos concretos que respaldan esa mirada: cargos, tipos de&nbsp;operación, sectores, jurisdicciones. Sin nombres de&nbsp;clientes ni cifras confidenciales.</li><li><b>03 · La forma de&nbsp;trabajar.</b> Una o dos frases propias sobre&nbsp;cómo ejerce. Es lo que impide que una bio se pueda intercambiar con&nbsp;otra.</li><li><b>04 · Las áreas.</b> Hasta cuatro, separadas por&nbsp;punto medio.</li><li><b>05 · Las credenciales.</b> Formación, certificaciones, colegiaciones e idiomas, en&nbsp;un bloque final y compacto.</li></ul>
+    </div>
+   </div>
+  </div>
+
+  <div class="blk" style="margin-top:30px"><h3 class="k">Cada afirmación con&nbsp;su evidencia</h3>
+   <div class="cols two">
+    <div><p>Cada dato de&nbsp;la bio ayuda al&nbsp;cliente a&nbsp;elegir. Reunimos la trayectoria que respalda la mirada, no la lista completa de&nbsp;lo que alguna vez se hizo.</p><p>«Amplia experiencia» no dice nada; «fui gerente de&nbsp;legales de&nbsp;una energética» lo dice todo.</p><p>Lo que no ayuda al&nbsp;cliente a&nbsp;elegir, sobra.</p></div>
+    <div class="bio"><h4>Carolina Garcés</h4><p class="rol">Directora de&nbsp;Onix | Talent &amp; Growth</p>
+     <p>Acompaño a&nbsp;dueños y directorios de&nbsp;empresas que necesitan que su estructura, su liderazgo y su talento avancen al&nbsp;ritmo de&nbsp;su estrategia. Comprendo los desafíos del&nbsp;negocio y los traduzco en&nbsp;decisiones concretas sobre&nbsp;cada una de&nbsp;esas dimensiones.</p>
+     <p>Comencé mi carrera en&nbsp;Banco Galicia, en&nbsp;Banca Empresa, con&nbsp;foco en&nbsp;generación de&nbsp;negocios. Luego construí una extensa trayectoria en&nbsp;Adecco Argentina, donde llegué a&nbsp;Directora de&nbsp;Selección de&nbsp;Operaciones Norte, con&nbsp;responsabilidad sobre&nbsp;26 sucursales. Esa combinación de&nbsp;experiencia comercial, dirección de&nbsp;equipos y conocimiento profundo del&nbsp;mercado de&nbsp;talento fue la base sobre&nbsp;la que fundé Onix.</p>
+     <p>Empiezo por&nbsp;entender el negocio y su estrategia, y recién después intervengo sobre&nbsp;lo que determina la ejecución: estructura, liderazgo, talento, procesos y cultura. Desafío los supuestos para&nbsp;que cada decisión se convierta en&nbsp;una capacidad concreta.</p>
+    </div>
+   </div>
+  </div>
+
+  <div class="blk" style="margin-top:30px"><h3 class="k">El tono de&nbsp;una bio</h3>
+   <div class="cols two">
+    <div><p>Se elige a&nbsp;quien ya resolvió algo parecido a&nbsp;lo que el cliente tiene enfrente.</p><p>Una bio presenta con&nbsp;qué criterio se toman las decisiones. Por eso se escribe en&nbsp;primera persona del&nbsp;singular, con&nbsp;frases directas y sin&nbsp;adjetivos vacíos.</p></div>
+    <div><p>Cada párrafo responde a&nbsp;una pregunta del&nbsp;lector: a&nbsp;quién acompaña, qué hizo antes y cómo trabaja. Si esas tres respuestas no se pueden intercambiar por&nbsp;las de&nbsp;otra persona, la bio cumple su función.</p><p>El tono es sereno y firme. Hablamos de&nbsp;estrategia, personas y ejecución con&nbsp;la seguridad de&nbsp;quien conoce el terreno, con&nbsp;lenguaje claro para&nbsp;un director y promesas que sostenemos con&nbsp;hechos.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 7 -->
+<section class="band alt" id="historia">
+ <div class="wrap">
+  <div class="chead"><span class="n">7</span><div><h2>Historia</h2></div></div>
+  <div class="cols two">
+   <div class="thesis"><p>Las empresas crecen cuando crecen las personas que las sostienen.</p></div>
+   <div><p>La historia de&nbsp;Onix se cuenta desde&nbsp;lo que la sostiene: sus personas, su criterio y su forma de&nbsp;acompañar.</p></div>
+  </div>
+  <div class="cols two" style="margin-top:26px">
+   <div><h3 class="k">El origen</h3></div>
+   <div><p class="quote" style="font-size:24px">Con más de&nbsp;veinte años de&nbsp;experiencia y presencia regional, trabajamos junto a&nbsp;nuestros clientes para&nbsp;fortalecer sus equipos, desarrollar liderazgos, optimizar estructuras y construir culturas capaces de&nbsp;impulsar resultados sostenibles.</p><p>Hoy sumamos a&nbsp;esa experiencia la inteligencia artificial al&nbsp;servicio de&nbsp;las personas, su desarrollo integral y el crecimiento de&nbsp;los negocios.</p></div>
+  </div>
+  <div class="blk" style="margin-top:34px"><h3 class="k">Lo que nos une</h3>
+   <div class="g3">
+    <div class="card"><div class="num">Criterio</div><p>«Leemos el contexto y proponemos el próximo movimiento que el negocio necesita.»</p></div>
+    <div class="card"><div class="num">Compromiso</div><p>«Nos involucramos, acompañamos y damos continuidad a&nbsp;cada decisión hasta&nbsp;que se concreta.»</p></div>
+    <div class="card"><div class="num">Confianza e integridad</div><p>«Construimos relaciones basadas en&nbsp;el respeto, la transparencia y el manejo responsable de&nbsp;la información.»</p></div>
+    <div class="card"><div class="num">Personas primero</div><p>«Ponemos a&nbsp;las personas en&nbsp;el centro de&nbsp;cada estrategia.»</p></div>
+    <div class="card"><div class="num">Flexibilidad y cercanía</div><p>«Nos adaptamos a&nbsp;cada cliente, con&nbsp;formato flexible y trato cercano, manteniendo un estándar compartido.»</p></div>
+    <div class="card"><div class="num">Evolución continua</div><p>«Aprendemos de&nbsp;cada proyecto y mejoramos nuestros procesos.»</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 8 -->
+<section class="band noche" id="identidad">
+ <div class="wrap cols two">
+  <div><span style="font-size:56px;font-weight:300;line-height:1;color:var(--doradoL)">8</span></div>
+  <div><h2 style="font-size:clamp(28px,3.6vw,44px);font-weight:400">Guía de&nbsp;aplicación de&nbsp;la identidad visual</h2><p style="margin-top:14px;max-width:44em;font-size:17px">Cada aplicación de&nbsp;la marca, ya sea en&nbsp;medios digitales, impresos o de&nbsp;publicidad externa, mantiene la coherencia visual y comunicacional. El objetivo es que cada punto de&nbsp;contacto con&nbsp;las organizaciones, los directivos y los aliados de&nbsp;Onix, actuales y futuros, refuerce los valores y la propuesta de&nbsp;la marca, y refleje lo que la sostiene: criterio, confianza, cercanía y compromiso.</p></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <div class="chead"><div><h2>Representación textual de&nbsp;la identidad</h2></div></div>
+  <div class="cols">
+   <div class="thesis"><p>El nombre es el primer punto de&nbsp;contacto con&nbsp;una marca y el que más veces se repite.</p><p class="plain">Aparece en&nbsp;una propuesta, en&nbsp;un informe de&nbsp;directorio, en&nbsp;una firma de&nbsp;correo o en&nbsp;una conversación entre&nbsp;dos empresarios que se recomiendan. Cada aparición suma o resta reconocimiento.</p></div>
+   <div><p class="namebox"><b>Onix</b> | Talent &amp; Growth</p><p>El estilo visual de&nbsp;Onix | Talent &amp; Growth está diseñado para&nbsp;expresar, con&nbsp;sobriedad y precisión, la esencia de&nbsp;nuestro trabajo: experiencia, atención directa, un equipo que integra capacidades y un alcance que no reconoce fronteras.</p></div>
+   <div><h3>Con el tagline</h3><p>En texto corrido, el nombre se escribe con&nbsp;inicial mayúscula y se destaca siempre en&nbsp;negrita. El tagline se escribe en&nbsp;inglés, no se traduce ni se modifica, y va separado de&nbsp;la firma por&nbsp;el pipe:</p><p class="pull" style="font-size:18px">Onix | Talent &amp; Growth</p></div>
+  </div>
+  <div class="wr" style="margin-top:20px">
+   <div class="ok"><h4>ESCRITURA CORRECTA</h4><p><b>Onix | Talent &amp; Growth</b></p></div>
+   <div class="no"><h4>ESCRITURA INCORRECTA</h4><p>ONIX, talent &amp; growth</p><p>Onix HR - Consultora</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <div class="chead"><div><h2>Masterbrand</h2></div></div>
+  <p style="max-width:52em">La masterbrand es el principal identificador visual y su uso correcto es crucial para&nbsp;mantener la consistencia de&nbsp;la marca en&nbsp;todos los medios.</p>
+  <div class="specs" style="margin-top:18px">
+   <figure class="spec"><div class="plate"><img src="descargas/onix-masterbrand-dorado.svg" alt="Masterbrand dorado"></div><figcaption><b>Principal</b> · Isologotipo dorado y bajada en&nbsp;gris.</figcaption></figure>
+   <figure class="spec"><div class="plate"><img src="descargas/onix-masterbrand-gris.svg" alt="Masterbrand gris"></div><figcaption><b>Gris</b> · Monocromo gris.</figcaption></figure>
+   <figure class="spec"><div class="plate dk"><img src="descargas/onix-negativo-blanco.svg" alt="Masterbrand en blanco sobre fondo oscuro"></div><figcaption><b>Negativo</b> · Blanco sobre&nbsp;fondos de&nbsp;color o oscuros.</figcaption></figure>
+  </div>
+  <div class="rule"><span>No estirar</span><span>No comprimir</span><span>No aplicar sombras</span><span>Respetar sus proporciones</span></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <div class="chead"><div><h2>Alternativas de&nbsp;color</h2></div></div>
+  <p style="max-width:52em">La masterbrand presenta alternativas de&nbsp;color que se usan con&nbsp;la misma lógica de&nbsp;la principal.</p>
+  <div class="specs2" style="margin-top:18px">
+   <figure class="spec"><div class="plate"><img src="descargas/onix-masterbrand-azul.svg" alt="Masterbrand celeste"></div><figcaption><b>Celeste</b> · #5587B7</figcaption></figure>
+   <figure class="spec"><div class="plate"><img src="descargas/onix-masterbrand-verde.svg" alt="Masterbrand verde"></div><figcaption><b>Verde</b> · #51A090</figcaption></figure>
+   <figure class="spec"><div class="plate"><img src="descargas/onix-masterbrand-colorado.svg" alt="Masterbrand colorado"></div><figcaption><b>Colorado</b> · #CC6B39</figcaption></figure>
+   <figure class="spec"><div class="plate"><img src="descargas/onix-masterbrand-violeta.svg" alt="Masterbrand violeta"></div><figcaption><b>Violeta</b> · #A08DA7</figcaption></figure>
+  </div>
+  <div class="rule"><span>No estirar</span><span>No comprimir</span><span>No aplicar sombras</span><span>Respetar sus proporciones</span></div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <div class="chead"><div><h2>Proporciones y área de&nbsp;resguardo</h2></div></div>
+  <div class="cols two">
+   <div><p><b>Siempre debe presentarse en&nbsp;su forma original</b> y no alterarse, expandirse ni distorsionarse cambiando sus proporciones de&nbsp;ninguna manera.</p><p style="color:var(--doradoD);font-weight:500">El área coloreada, determinada por&nbsp;la altura de&nbsp;la letra «i» del&nbsp;logo, es el espacio de&nbsp;resguardo que nunca debe ser invadido por&nbsp;otro objeto.</p></div>
+   <figure class="figw"><div class="plate" style="background:var(--soft)"><img src="descargas/onix-masterbrand-dorado.svg" alt="Masterbrand con su área de resguardo" style="border:0"></div></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <div class="chead"><div><h2>Fondos color</h2></div></div>
+  <div class="cols two">
+   <div><p>La marca presenta variantes auxiliares en&nbsp;su aplicación sobre&nbsp;los colores primarios de&nbsp;la identidad. Se deben utilizar siempre respetando las visuales aquí representadas.</p></div>
+   <div class="specs2">
+    <figure class="spec"><div class="plate" style="background:var(--dorado)"><img src="descargas/onix-negativo-blanco.svg" alt="Negativo blanco sobre dorado"></div></figure>
+    <figure class="spec"><div class="plate dk"><img src="descargas/onix-masterbrand-dorado.svg" alt="Masterbrand dorado sobre negro"></div></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <div class="chead"><div><h2>Colores</h2></div></div>
+  <p style="max-width:52em">La paleta se utiliza de&nbsp;forma coherente en&nbsp;todos los puntos de&nbsp;contacto para&nbsp;garantizar una imagen visual sólida y reconocible.</p>
+  <div class="pal4" style="margin-top:16px" id="scales"></div>
+  <h3 class="k" style="margin-top:30px">Colores planos principales</h3>
+  <div class="mainc" id="mainc"></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <div class="chead"><div><h2>Tipografía</h2></div></div>
+  <div class="type">
+   <div><div class="aa">Aa</div><p style="margin-top:20px;max-width:34em"><b>Kanit</b> es la tipografía principal. Es una fuente de&nbsp;Google que presenta muchas alternativas de&nbsp;aplicación, lo que permite gran versatilidad para&nbsp;su uso en&nbsp;textos en&nbsp;colores oscuros sobre&nbsp;fondos blancos o claros, para&nbsp;garantizar la legibilidad.</p><p style="max-width:34em"><b>Roboto</b> es la tipografía secundaria, para&nbsp;notas, rótulos y textos de&nbsp;apoyo.</p></div>
+   <div class="w">
+    <div style="font-weight:300"><span>Kanit Light</span><span>Bajadas y textos de&nbsp;lectura</span></div>
+    <div style="font-weight:400"><span>Kanit Regular</span><span>Texto corrido</span></div>
+    <div style="font-weight:500"><span>Kanit Medium</span><span>Subtítulos</span></div>
+    <div style="font-weight:700"><span>Kanit Bold</span><span>Títulos y destacados</span></div>
+    <div style="font-weight:900"><span>Kanit Black</span><span>Titulares grandes</span></div>
+    <div style="font-family:'Roboto',sans-serif;font-weight:400"><span>Roboto Regular</span><span>Notas y rótulos</span></div>
+    <div style="font-family:'Roboto',sans-serif;font-weight:700"><span>Roboto Bold</span><span>Destacados secundarios</span></div>
+   </div>
+  </div>
+  <div class="typebar"><div><b>Onix | Talent &amp; Growth</b><span>Criterio, confianza y compromiso.</span></div><em>Aa</em></div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <div class="chead"><div><h2>Otras aplicaciones del&nbsp;isologotipo</h2></div></div>
+  <div class="cols two">
+   <div><p>La identidad visual representada por&nbsp;el isotipo puede presentarse con&nbsp;estas alternativas, y no de&nbsp;otra forma.</p><p>En perfiles de&nbsp;redes sociales, el isotipo se presenta dentro de&nbsp;un círculo, en&nbsp;cada una de&nbsp;las versiones de&nbsp;color.</p></div>
+   <figure class="figw"><div class="plate" style="background:#fff"><div style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;width:100%"><img src="descargas/onix-isotipo-dorado.svg" alt="Isotipo dorado"><img src="descargas/onix-isotipo-azul.svg" alt="Isotipo celeste"><img src="descargas/onix-isotipo-verde.svg" alt="Isotipo verde"><img src="descargas/onix-isotipo-colorado.svg" alt="Isotipo colorado"><img src="descargas/onix-isotipo-violeta.svg" alt="Isotipo violeta"><img src="descargas/onix-isotipo-gris.svg" alt="Isotipo gris"></div></div></figure>
+  </div>
+  <div class="rule"><span>No estirar</span><span>No comprimir</span><span>No aplicar sombras</span><span>Respetar sus proporciones</span></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <div class="chead"><div><h2>Tamaños mínimos</h2></div></div>
+  <div class="cols two">
+   <div><p>La masterbrand y sus variantes presentan limitaciones en&nbsp;su aplicación mínima, dadas por&nbsp;el umbral de&nbsp;reproducción o emisión que permita la legibilidad de&nbsp;todos sus componentes.</p><ul class="gt"><li><b>5 mm de&nbsp;alto</b> es la medida mínima sugerida para&nbsp;la aplicación de&nbsp;la marca.</li><li><b>15 mm de&nbsp;alto</b> es la medida mínima sugerida para&nbsp;que la marca se aplique con&nbsp;la bajada «Talent &amp; Growth».</li></ul></div>
+   <div><p class="pull" style="font-size:17px">Medida mínima sugerida: 15 mm de&nbsp;alto con&nbsp;bajada.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <div class="chead"><div><h2>Fondos</h2></div></div>
+  <div class="cols two">
+   <div><p>Fondos para&nbsp;presentaciones, pantallas y piezas digitales. Se deben utilizar siempre respetando las visuales aquí representadas.</p></div>
+   <div class="specs2">
+    <figure class="figw"><img src="descargas/onix-fondo-dorado.svg" alt="Fondo dorado con líneas"></figure>
+    <figure class="figw"><img src="descargas/onix-fondo-azul-noche.svg" alt="Fondo azul noche con líneas"></figure>
+    <figure class="figw"><img src="descargas/onix-fondo-rojo.svg" alt="Fondo colorado con líneas"></figure>
+    <figure class="figw"><img src="descargas/onix-fondo-negro.svg" alt="Fondo negro con líneas"></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <div class="chead"><div><h2>Aplicaciones de&nbsp;marca</h2></div></div>
+  <p style="max-width:52em">La identidad se aplica en&nbsp;propuestas, brochure, informes, presentaciones, redes sociales, firma de&nbsp;correo y piezas para&nbsp;móvil. El brochure y las piezas se piensan para&nbsp;leerse en&nbsp;el celular, no solo en&nbsp;un PDF A4.</p>
+  <div class="mock" style="margin-top:18px">
+   <figure class="figw"><img src="descargas/onix-aplicacion-caja-frente.jpg" alt="Caja con el frente de la identidad de Onix, mockup de aplicación"></figure>
+   <div><h3 class="k">Caja de&nbsp;regalo</h3><p>Aplicación de&nbsp;la identidad sobre&nbsp;el frente de&nbsp;una caja. El dorado, las líneas y el masterbrand en&nbsp;blanco muestran cómo la marca se sostiene en&nbsp;un soporte físico, con&nbsp;la misma coherencia que en&nbsp;lo digital.</p><p style="color:var(--mute);font-size:15px">Mockup de&nbsp;referencia para&nbsp;validar aplicaciones.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="descargas">
+ <div class="wrap">
+  <div class="chead"><div><h2>Descargas</h2></div></div>
+  <div class="cols two">
+   <div class="thesis"><p>Todos los masters de&nbsp;la identidad, listos para&nbsp;usar.</p></div>
+   <div><p>Cada versión se descarga en&nbsp;tres formatos: <b>SVG</b> vectorial, para&nbsp;imprenta y cualquier ampliación; <b>PNG</b> en&nbsp;alta resolución (3000 px) con&nbsp;fondo transparente, para&nbsp;piezas digitales y presentaciones; y <b>JPG</b> en&nbsp;alta resolución sobre&nbsp;fondo blanco, para&nbsp;usos donde no se admite transparencia.</p><p>Lo que se ve en&nbsp;esta página son versiones livianas para&nbsp;la web. Lo que se descarga son los originales.</p><a class="dlall" href="descargas/onix-identidad-visual.zip" download>Descargar todo (ZIP)</a></div>
+  </div>
+
+  <h3 class="k" style="margin-top:30px">Masterbrand</h3>
+  <div class="dlg">
+   <div class="dlc"><div class="dlp"><img src="assets/prev/prev-onix-masterbrand-dorado.png" alt="Principal · dorado"></div><div class="dln">Principal · dorado</div><div class="dlb"><a href="descargas/onix-masterbrand-dorado.svg" download>SVG</a><a href="descargas/onix-masterbrand-dorado.png" download>PNG</a><a href="descargas/onix-masterbrand-dorado.jpg" download>JPG</a></div></div>
+   <div class="dlc"><div class="dlp"><img src="assets/prev/prev-onix-masterbrand-gris.png" alt="Gris"></div><div class="dln">Gris</div><div class="dlb"><a href="descargas/onix-masterbrand-gris.svg" download>SVG</a><a href="descargas/onix-masterbrand-gris.png" download>PNG</a><a href="descargas/onix-masterbrand-gris.jpg" download>JPG</a></div></div>
+   <div class="dlc"><div class="dlp"><img src="assets/prev/prev-onix-masterbrand-azul.png" alt="Celeste"></div><div class="dln">Alternativa · celeste</div><div class="dlb"><a href="descargas/onix-masterbrand-azul.svg" download>SVG</a><a href="descargas/onix-masterbrand-azul.png" download>PNG</a><a href="descargas/onix-masterbrand-azul.jpg" download>JPG</a></div></div>
+   <div class="dlc"><div class="dlp"><img src="assets/prev/prev-onix-masterbrand-verde.png" alt="Verde"></div><div class="dln">Alternativa · verde</div><div class="dlb"><a href="descargas/onix-masterbrand-verde.svg" download>SVG</a><a href="descargas/onix-masterbrand-verde.png" download>PNG</a><a href="descargas/onix-masterbrand-verde.jpg" download>JPG</a></div></div>
+   <div class="dlc"><div class="dlp"><img src="assets/prev/prev-onix-masterbrand-colorado.png" alt="Colorado"></div><div class="dln">Alternativa · colorado</div><div class="dlb"><a href="descargas/onix-masterbrand-colorado.svg" download>SVG</a><a href="descargas/onix-masterbrand-colorado.png" download>PNG</a><a href="descargas/onix-masterbrand-colorado.jpg" download>JPG</a></div></div>
+   <div class="dlc"><div class="dlp"><img src="assets/prev/prev-onix-masterbrand-violeta.png" alt="Violeta"></div><div class="dln">Alternativa · violeta</div><div class="dlb"><a href="descargas/onix-masterbrand-violeta.svg" download>SVG</a><a href="descargas/onix-masterbrand-violeta.png" download>PNG</a><a href="descargas/onix-masterbrand-violeta.jpg" download>JPG</a></div></div>
+   <div class="dlc"><div class="dlp dk"><img src="assets/prev/prev-onix-negativo-blanco.png" alt="Negativo blanco"></div><div class="dln">Negativo · blanco</div><div class="dlb"><a href="descargas/onix-negativo-blanco.svg" download>SVG</a><a href="descargas/onix-negativo-blanco.png" download>PNG</a><a href="descargas/onix-negativo-blanco.jpg" download>JPG</a></div></div>
+  </div>
+
+  <h3 class="k" style="margin-top:30px">Isotipo para&nbsp;perfiles</h3>
+  <div class="dlg">
+   <div class="dlc"><div class="dlp"><img src="assets/prev/prev-onix-isotipo-dorado.png" alt="Isotipo dorado"></div><div class="dln">Dorado</div><div class="dlb"><a href="descargas/onix-isotipo-dorado.svg" download>SVG</a><a href="descargas/onix-isotipo-dorado.png" download>PNG</a><a href="descargas/onix-isotipo-dorado.jpg" download>JPG</a></div></div>
+   <div class="dlc"><div class="dlp"><img src="assets/prev/prev-onix-isotipo-azul.png" alt="Isotipo celeste"></div><div class="dln">Celeste</div><div class="dlb"><a href="descargas/onix-isotipo-azul.svg" download>SVG</a><a href="descargas/onix-isotipo-azul.png" download>PNG</a><a href="descargas/onix-isotipo-azul.jpg" download>JPG</a></div></div>
+   <div class="dlc"><div class="dlp"><img src="assets/prev/prev-onix-isotipo-verde.png" alt="Isotipo verde"></div><div class="dln">Verde</div><div class="dlb"><a href="descargas/onix-isotipo-verde.svg" download>SVG</a><a href="descargas/onix-isotipo-verde.png" download>PNG</a><a href="descargas/onix-isotipo-verde.jpg" download>JPG</a></div></div>
+   <div class="dlc"><div class="dlp"><img src="assets/prev/prev-onix-isotipo-colorado.png" alt="Isotipo colorado"></div><div class="dln">Colorado</div><div class="dlb"><a href="descargas/onix-isotipo-colorado.svg" download>SVG</a><a href="descargas/onix-isotipo-colorado.png" download>PNG</a><a href="descargas/onix-isotipo-colorado.jpg" download>JPG</a></div></div>
+   <div class="dlc"><div class="dlp"><img src="assets/prev/prev-onix-isotipo-violeta.png" alt="Isotipo violeta"></div><div class="dln">Violeta</div><div class="dlb"><a href="descargas/onix-isotipo-violeta.svg" download>SVG</a><a href="descargas/onix-isotipo-violeta.png" download>PNG</a><a href="descargas/onix-isotipo-violeta.jpg" download>JPG</a></div></div>
+   <div class="dlc"><div class="dlp"><img src="assets/prev/prev-onix-isotipo-gris.png" alt="Isotipo gris"></div><div class="dln">Gris</div><div class="dlb"><a href="descargas/onix-isotipo-gris.svg" download>SVG</a><a href="descargas/onix-isotipo-gris.png" download>PNG</a><a href="descargas/onix-isotipo-gris.jpg" download>JPG</a></div></div>
+  </div>
+
+  <h3 class="k" style="margin-top:30px">Fondos</h3>
+  <div class="dlg">
+   <div class="dlc"><div class="dlp"><img src="assets/prev/prev-onix-fondo-dorado.png" alt="Fondo dorado"></div><div class="dln">Dorado</div><div class="dlb"><a href="descargas/onix-fondo-dorado.svg" download>SVG</a><a href="descargas/onix-fondo-dorado.png" download>PNG</a><a href="descargas/onix-fondo-dorado.jpg" download>JPG</a></div></div>
+   <div class="dlc"><div class="dlp"><img src="assets/prev/prev-onix-fondo-azul-noche.png" alt="Fondo azul noche"></div><div class="dln">Azul noche</div><div class="dlb"><a href="descargas/onix-fondo-azul-noche.svg" download>SVG</a><a href="descargas/onix-fondo-azul-noche.png" download>PNG</a><a href="descargas/onix-fondo-azul-noche.jpg" download>JPG</a></div></div>
+   <div class="dlc"><div class="dlp"><img src="assets/prev/prev-onix-fondo-rojo.png" alt="Fondo colorado"></div><div class="dln">Colorado</div><div class="dlb"><a href="descargas/onix-fondo-rojo.svg" download>SVG</a><a href="descargas/onix-fondo-rojo.png" download>PNG</a><a href="descargas/onix-fondo-rojo.jpg" download>JPG</a></div></div>
+   <div class="dlc"><div class="dlp dk"><img src="assets/prev/prev-onix-fondo-negro.png" alt="Fondo negro"></div><div class="dln">Negro</div><div class="dlb"><a href="descargas/onix-fondo-negro.svg" download>SVG</a><a href="descargas/onix-fondo-negro.png" download>PNG</a><a href="descargas/onix-fondo-negro.jpg" download>JPG</a></div></div>
+  </div>
+
+  <h3 class="k" style="margin-top:30px">Aplicación</h3>
+  <div class="dlg">
+   <div class="dlc"><div class="dlp"><img src="assets/prev/prev-onix-aplicacion-caja-frente.jpg" alt="Frente de caja"></div><div class="dln">Caja · frente (mockup)</div><div class="dlb"><a href="descargas/onix-aplicacion-caja-frente.png" download>PNG</a><a href="descargas/onix-aplicacion-caja-frente.jpg" download>JPG</a></div></div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer class="band">
+ <div class="wrap">
+  <div><h2 style="font-size:24px;font-weight:400">Guía de&nbsp;uso de&nbsp;la identidad visual</h2><p style="margin-top:12px">Los masters de&nbsp;la identidad se descargan en&nbsp;la sección <a href="#descargas">Descargas</a>. Para validar cualquier uso de&nbsp;la marca en&nbsp;una acción de&nbsp;comunicación, comunicarse con&nbsp;Frank Sozzani: <a href="mailto:franksozzani@fksc.com.ar">franksozzani@fksc.com.ar</a></p></div>
+  <div style="display:flex;gap:16px;align-items:center;justify-content:flex-end"><p style="font-size:13px;opacity:.75;margin:0;text-align:right;font-family:'Roboto',sans-serif">FKSC | Comunicación Estratégica<br>Versión 1 · diciembre 2026</p><a href="https://fksc.com.ar"><img src="assets/fksc-brujula.png" alt="FKSC" width="48" height="48"></a></div>
+ </div>
+</footer>
+
+<script>
+{
+const S=[["Dorados",["#D1C698","#BEB27F","#AC9E59","#9C8D32","#8C7D22"]],["Grises",["#A8A6A6","#919090","#7A7D7D","#5B5E5E","#3B3E3E"]],["Neutros",["#F6F6F5","#E1E0DF","#CBCAC8","#B5B4B1","#9F9F99"]],["Celestes",["#94ADCF","#7599C3","#5587B7","#47729A","#375B7D"]]];
+const lum=h=>{const[r,g,b]=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));return .299*r+.587*g+.114*b};
+document.getElementById('scales').innerHTML=S.map(s=>`<div class="scale"><h4>${s[0]}</h4>${s[1].map(c=>`<div style="background:${c};color:${lum(c)>150?'#2B2A26':'#fff'}">${c}</div>`).join('')}</div>`).join('');
+const M=[["Dorado Onix","#AC9E59","20.20.70.20","172.158.89"],["Gris Onix","#7A7D7D","60.50.50.0","122.125.125"],["Neutro Onix","#CBCAC8","20.16.17.0","203.202.200"]];
+document.getElementById('mainc').innerHTML=M.map(m=>`<div class="sw"><i style="background:${m[1]}"></i><div><b>${m[0]}</b>HEX ${m[1]}<br>RGB ${m[3]}<br>CMYK ${m[2]}</div></div>`).join('');
+const links=[...document.querySelectorAll('#nav a')];
+const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id));const a=links.find(a=>a.classList.contains('on'));if(a){const n=document.getElementById('nav');n.scrollLeft=a.offsetLeft-n.offsetLeft-20}}})},{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('main section[id]').forEach(s=>io.observe(s));
+}
+</script>
+</body>
+</html>
