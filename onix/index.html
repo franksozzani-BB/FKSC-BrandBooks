@@ -167,7 +167,9 @@ footer a{color:var(--doradoL)}
 .mock{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,48px);align-items:center}
 .mock img{width:100%;height:auto;display:block;border-radius:6px}
 @media(max-width:760px){.mock{grid-template-columns:1fr}}
-#masterbrand .spec img{width:68%;max-width:68%;margin:0 auto;display:block}
+#masterbrand .spec .plate{padding:clamp(20px,2.5vw,32px)}
+#masterbrand .spec img{width:min(100%,280px);max-width:100%;margin:0 auto;display:block}
+.altc .spec img{width:min(100%,280px);max-width:100%;margin:0 auto;display:block}
 .sizes{display:flex;flex-direction:column;gap:22px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:26px 28px}
 .sizes>div{display:flex;align-items:center;gap:20px}
 .sizes span{flex:none;width:56px;font-family:"Roboto",sans-serif;font-size:13px;color:var(--mute)}
@@ -617,7 +619,7 @@ footer a{color:var(--doradoL)}
  <div class="wrap">
   <div class="chead"><div><h2>Alternativas de&nbsp;color</h2></div></div>
   <p style="max-width:52em">La masterbrand presenta alternativas de&nbsp;color que se usan con&nbsp;la misma lógica de&nbsp;la principal.</p>
-  <div class="specs2" style="margin-top:18px">
+  <div class="specs2 altc" style="margin-top:18px">
    <figure class="spec"><div class="plate"><img src="descargas/onix-masterbrand-azul.svg" alt="Masterbrand celeste"></div><figcaption><b>Celeste</b> · #5587B7</figcaption></figure>
    <figure class="spec"><div class="plate"><img src="descargas/onix-masterbrand-verde.svg" alt="Masterbrand verde"></div><figcaption><b>Verde</b> · #51A090</figcaption></figure>
    <figure class="spec"><div class="plate"><img src="descargas/onix-masterbrand-colorado.svg" alt="Masterbrand colorado"></div><figcaption><b>Colorado</b> · #CC6B39</figcaption></figure>
